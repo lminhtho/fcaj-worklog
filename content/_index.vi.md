@@ -9,15 +9,15 @@ chapter: false
 
 ## Thông tin sinh viên
 
-&emsp; **Họ và tên:** Trần Bình Minh
+&emsp; **Họ và tên:** :Lê Minh Thọ
 
-&emsp; **Số điện thoại:** 0903523399
+&emsp; **Số điện thoại:** 0978479843
 
-&emsp; **Email:** <minhtb1105@gmail.com>  
+&emsp; **Email:** <tholmde170693@fpt.edu.vn>  
 
 &emsp; **Trường:** FPT University
 
-&emsp; **Ngành:** Artificial Intelligence
+&emsp; **Ngành:** Kỹ Thuật Phần Mềm
 
 &emsp; **Lớp:** AWS092026
 
@@ -27,7 +27,7 @@ chapter: false
 
 &emsp; **Thời gian thực tập:** Từ ngày 14/09/2026 đến ngày 14/12/2026
 
-![Ảnh đại diện của bạn](/images/avatar.png)
+![Ảnh đại diện của bạn](/images/myavatar.png)
 
 ## Nội dung báo cáo
 

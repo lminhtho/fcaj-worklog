@@ -6,123 +6,132 @@ chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+# Event Report: "AWS Student Community Day Vietnam 2026"
 
 ## Event Objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+- Share practical knowledge and experience in Cloud Computing, Artificial Intelligence, and AWS technologies.
+- Introduce modern technology solutions and emerging trends in Cloud Computing and Generative AI.
+- Help students better understand how AWS services can be applied to software development and real-world problem-solving.
+- Provide opportunities to learn from experienced speakers and technology professionals.
+- Provide career guidance and help students develop essential skills in Cloud Computing and AI.
+- Connect students from different universities and encourage learning, innovation, and knowledge sharing.
+- Build and strengthen the AWS Student Builder Group community in Vietnam.
+- Encourage students to actively explore, practice, and apply AWS technologies to academic projects and future professional work.
 
-## Speakers
+## Event Information
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+| Category | Details |
+| -------- | -------- |
+| Event | AWS Student Community Day Vietnam 2026 |
+| Date | November 21, 2026 |
+| Location | AWS Vietnam Office, 26th Floor, Bitexco Financial Tower, Ho Chi Minh City |
+| Organizer | AWS Student Builder Group |
+| Speakers | Speakers and professionals in Cloud Computing and AI |
+| Participants | University students, FCAJ interns, and AWS community members |
+| My Role | Attendee |
 
 ## Key Highlights
 
-### Identifying the drawbacks of legacy application architecture
+### 1. Overview of Cloud Computing and AWS
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+- Explored the role of Cloud Computing in digital transformation and modern application development.
+- Understood the benefits of AWS for individuals and businesses, particularly scalability, flexibility, security, and cost optimization.
+- Recognized the importance of selecting appropriate AWS services based on specific project requirements.
 
-### Transitioning to modern application architecture – Microservices
+### 2. Artificial Intelligence and Emerging Technology Trends
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+- Explored the potential applications of Artificial Intelligence (AI) and Generative AI in education, software development, and real-world problem-solving.
+- Recognized the role of AI in helping developers improve productivity and automate tasks.
+- Understood the importance of combining programming, Cloud Computing, and Artificial Intelligence knowledge to meet current technological demands.
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+### 3. Skill Development and Career Orientation
 
-### Domain-Driven Design (DDD)
+- Explored the knowledge and skills required to pursue a career in Cloud Computing and Software Engineering.
+- Recognized the importance of hands-on practice through personal projects, team projects, and AWS labs.
+- Identified suitable learning paths and AWS certifications based on personal abilities and career goals.
+- Recognized the importance of developing communication, teamwork, critical thinking, and problem-solving skills alongside technical expertise.
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+### 4. The Role of the AWS Student Builder Group Community
 
-### Event-Driven Architecture
+- Learned about the role of the AWS Student Builder Group in helping students access and learn AWS technologies.
+- Recognized the value of participating in workshops, seminars, and community knowledge-sharing activities.
+- Expanded networking opportunities with students from different universities who share a passion for technology.
+- Encouraged proactive learning, knowledge sharing, and collaborative development.
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
+### 5. Connecting Knowledge with Practical Applications
 
-### Compute Evolution
+- Connected the knowledge gained at university and during the FCAJ internship program with real-world problems.
+- Understood the importance of designing systems based on business requirements, performance, security, and cost considerations.
+- Recognized that learning technology should go beyond theoretical knowledge and include hands-on practice and practical experience.
 
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
+## Lessons Learned
 
-### Amazon Q Developer
+- Gained a better understanding of the role of Cloud Computing and Artificial Intelligence in today's information technology industry.
+- Expanded my knowledge of the AWS ecosystem and the application of cloud services in software development.
+- Recognized the importance of selecting appropriate technologies based on the practical requirements of each project.
+- Understood the essential skills required to pursue a career in Cloud Computing, AI, and Software Engineering.
+- Gained clearer direction in developing a learning roadmap, practicing AWS services, and pursuing AWS certifications in the future.
+- Developed a greater appreciation for communication, teamwork, and knowledge-sharing skills.
+- Understood the value of participating in technology communities to stay updated with industry developments and expand professional networks.
+- Gained additional motivation to continue learning, exploring new technologies, and developing myself in the field of information technology.
 
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+## Application to Work
 
-## Key Takeaways
-
-### Design Mindset
-
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
-
-### Technical Architecture
-
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
-
-### Modernization Strategy
-
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
-
-## Applying to Work
-
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+- Apply AWS knowledge to the design, development, and deployment of software projects.
+- Explore and utilize AI tools to support programming, requirements analysis, software testing, and debugging throughout the application development process.
+- Apply cloud computing principles to build scalable, secure, and cost-efficient systems.
+- Actively practice AWS services through personal projects and projects within the FCAJ internship program.
+- Develop a learning roadmap aligned with my goal of becoming a Software Engineer while strengthening my knowledge of Cloud Computing.
+- Improve communication, teamwork, and idea presentation skills throughout project development.
+- Actively participate in AWS community activities to stay updated with emerging technology trends and learn from practical experiences.
 
 ## Event Experience
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+### Learning from the Speakers
 
-### Learning from highly skilled speakers
+By attending AWS Student Community Day Vietnam 2026, I had the opportunity to expand my knowledge of Cloud Computing, Artificial Intelligence, and career development in the information technology industry.
 
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+From a student's perspective, I realized that developing technical knowledge should go hand in hand with practical experience, problem-solving skills, and a proactive learning mindset.
 
-### Hands-on technical exposure
+### Networking with Students from Different Universities
 
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+The event provided an opportunity to connect with students who share a passion for technology.
 
-### Leveraging modern tools
+Meeting individuals with similar academic interests and career goals gave me additional motivation to improve my knowledge and skills while actively participating in community activities.
 
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
+### Experiencing the AWS Community Environment
 
-### Networking and discussions
+Through this event, I realized that the AWS community is not only a place for sharing technical knowledge but also an environment where students can connect, learn, and develop themselves.
 
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
+It was also an opportunity to better understand the importance of building professional relationships in the information technology industry.
 
-### Lessons learned
+### Personal Development and Career Orientation
 
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
+After attending the event, I gained a clearer understanding of the knowledge and skills that I need to develop in preparation for my future career.
 
-### Some event photos
+In addition to improving my programming skills, I aim to deepen my understanding of AWS, system architecture, and the application of Artificial Intelligence in software development.
 
-*Add your event photos here*  
+### Key Takeaways
 
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+- Proactively update my knowledge and stay informed about emerging technology trends.
+- Combine theoretical knowledge with hands-on practice through real-world projects.
+- Establish a clear learning roadmap and career development plan.
+- Continuously improve both technical expertise and soft skills.
+- Actively participate in technology events and communities to expand my knowledge and professional network.
+- Select technologies based on practical requirements, performance, security, and cost considerations.
+- Maintain a mindset of continuous learning, innovation, and adaptability to technological changes.
+
+> Overall, AWS Student Community Day Vietnam 2026 not only provided me with an opportunity to expand my technical knowledge but also gave me additional motivation, clearer career direction, and a deeper appreciation for community-based learning. It was a meaningful experience throughout my academic and internship journey, helping me better prepare for my future career as a Software Engineer.
+
+### Photos from the Event
+
+![Event Photo 1](/images/event2/hinh1.jpg)
+
+![Event Photo 2](/images/event2/hinh2.jpg)
+
+![Event Photo 3](/images/event2/hinh3.jpg)
+
+![Event Photo 4](/images/event2/hinh4.jpg)
+
+> Overall, the event not only provided valuable technical knowledge but also helped me improve my approach to application design, system modernization, and effective collaboration across teams.

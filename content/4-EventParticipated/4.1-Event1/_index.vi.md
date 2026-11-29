@@ -6,123 +6,113 @@ chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+# Bài thu hoạch “Buổi chia sẻ về Amazon Bedrock cùng các mentor FCAJ”
 
 ## Mục Đích Của Sự Kiện
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+- Giới thiệu Amazon Bedrock và cách xây dựng ứng dụng AI tạo sinh trên AWS.
+- Hướng dẫn chọn và gọi foundation model an toàn, kiểm soát được chi phí.
+- Giải thích RAG (retrieval-augmented generation) với Knowledge Bases, Guardrails và agent.
+- Tạo cơ hội để các nhóm thực tập trình bày kiến trúc dự án và nhận góp ý.
 
-## Danh Sách Diễn Giả
+## Thông tin sự kiện
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+| Hạng mục | Chi tiết |
+| -------- | -------- |
+| Sự kiện | Buổi chia sẻ kiến thức Amazon Bedrock|
+| Thời gian | 14/11/2026 | 
+| Địa điểm | Văn phòng AWS Việt Nam, Thành phố Hồ Chí Minh |
+| Người chia sẻ | Các mentor FCAJ |
+| Người tham dự | Thực tập sinh FCAJ |
+| Vai trò của em | 	Người tham dự |
 
 ## Nội Dung Nổi Bật
 
-### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+### 1. Amazon Bedrock là gì
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+- Dịch vụ managed, serverless: một API để dùng nhiều foundation model của Amazon (Amazon Nova) và các nhà cung cấp khác (Anthropic, Meta, Mistral AI, Cohere…).
+- Trả tiền theo token (on-demand), hoặc dùng batch inference và provisioned throughput cho khối lượng lớn, ổn định.
+- Prompt và kết quả không được dùng để huấn luyện model và không chia sẻ cho nhà cung cấp model.
 
-### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+### 2. Chọn model
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+- So sánh chất lượng, độ trễ, giá mỗi 1 triệu token vào/ra, cửa sổ ngữ cảnh, loại đầu vào (văn bản, ảnh, tài liệu) và khả năng tool use.
+- Đọc model card để biết Region và kiểu inference: một số model chỉ có qua cross-Region inference profile (ví dụ profile APAC), chuyển request giữa các Region trong cùng khu vực địa lý.
+- Xin quyền model và kiểm tra quota ngay từ đầu dự án, không để đến cuối.
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+### 3. Gọi model bằng Converse API
 
-### Domain-Driven Design (DDD)
+- Một định dạng request cho mọi model: system prompt, messages, tham số suy luận (temperature, số token tối đa) và tool.
+- Tool use cho phép model trả JSON mà chương trình kiểm tra được, thay vì văn bản tự do.
+- Prompt caching dùng lại phần ngữ cảnh dài, lặp lại (system prompt, tài liệu) để giảm chi phí và độ trễ.
+- Streaming (ConverseStream) phù hợp giao diện dạng chat.
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
+### 4. Agent
 
-### Event-Driven Architecture
+- Amazon Bedrock Agents và Amazon Bedrock AgentCore để chạy agent trên AWS; các framework mã nguồn mở như Strands Agents để viết agent bằng code.
+- Đánh đổi: agent tự trị linh hoạt hơn, còn luồng xử lý cố định (ví dụ AWS Step Functions) dễ kiểm thử, kiểm toán và kiểm soát chi phí hơn.
 
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
+### 5. Các nhóm trình bày kiến trúc
 
-### Compute Evolution
-
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
-
-### Amazon Q Developer
-
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+- Các nhóm thực tập trình bày kiến trúc AWS của dự án. Nhiều thiết kế chạy agent viết bằng Strands Agents trên Amazon ECS với Fargate trong subnet private, image lưu ở Amazon ECR, phía trước là Application Load Balancer, kèm công cụ theo dõi như Langfuse.
+- Sau mỗi phần trình bày là hỏi đáp về luồng dữ liệu, bảo mật và chi phí của thiết kế, giúp em thấy người chấm quan tâm điều gì ở một sơ đồ kiến trúc.
 
 ## Những Gì Học Được
+- Hiểu được cách Amazon Bedrock hỗ trợ xây dựng ứng dụng Generative AI thông qua các foundation model mà không cần quản lý cơ sở hạ tầng.
+- Biết cách lựa chọn model phù hợp với yêu cầu dự án dựa trên chất lượng, chi phí, độ trễ, khả năng xử lý dữ liệu và hỗ trợ tool use.
+- Hiểu được cách sử dụng Converse API, Prompt Caching và Streaming để tối ưu hiệu suất, chi phí và trải nghiệm người dùng.
+- Nắm được vai trò của Amazon Bedrock Agents, Amazon Bedrock AgentCore và Strands Agents trong việc xây dựng và triển khai AI Agent trên AWS.
+- Hiểu được sự khác biệt giữa AI Agent tự trị và quy trình xử lý cố định, từ đó lựa chọn giải pháp phù hợp với yêu cầu nghiệp vụ.
+- Học hỏi cách thiết kế kiến trúc AWS thông qua các phần trình bày thực tế, đặc biệt là việc kết hợp Amazon ECS, AWS Fargate, Amazon ECR và Application Load Balancer.
+- Nâng cao khả năng phân tích, đánh giá và trình bày sơ đồ kiến trúc hệ thống dựa trên các yếu tố bảo mật, hiệu suất, khả năng mở rộng và tối ưu chi phí.
+- Tích lũy thêm kiến thức và kinh nghiệm thực tế để áp dụng vào quá trình phát triển các ứng dụng AI trên nền tảng AWS trong tương lai.
 
-### Tư Duy Thiết Kế
-
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
-
-### Kiến Trúc Kỹ Thuật
-
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
-
-### Chiến Lược Hiện Đại Hóa
-
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
 
 ## Ứng Dụng Vào Công Việc
 
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
+- Áp dụng Amazon Bedrock để phát triển các ứng dụng Generative AI như chatbot, trợ lý ảo và hệ thống hỗ trợ xử lý thông tin tự động.
+- Lựa chọn foundation model phù hợp với yêu cầu của dự án nhằm cân bằng giữa chất lượng, hiệu suất và chi phí vận hành.
+- Sử dụng Converse API, Prompt Caching và Streaming để tối ưu quá trình tích hợp AI vào ứng dụng.
+- Áp dụng Amazon Bedrock AgentCore và Strands Agents để xây dựng AI Agent hỗ trợ tự động hóa các quy trình nghiệp vụ.
+- Vận dụng kiến thức về Amazon ECS, AWS Fargate, Amazon ECR và Application Load Balancer để thiết kế và triển khai ứng dụng trên AWS.
+- Chú trọng các yếu tố bảo mật, khả năng mở rộng, giám sát hệ thống và tối ưu chi phí trong quá trình phát triển phần mềm.
+- Áp dụng kinh nghiệm từ các phần trình bày và hỏi đáp để cải thiện kỹ năng thiết kế, phân tích và trình bày kiến trúc hệ thống trong các dự án thực tế.
 
 ## Trải nghiệm trong event
 
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
+Thông qua những chia sẻ của các mentor, em hiểu rõ hơn về cách sử dụng Amazon Bedrock để xây dựng các ứng dụng Generative AI. Những ví dụ thực tế giúp em nắm bắt được cách lựa chọn foundation model, tối ưu chi phí và triển khai AI Agent phù hợp với từng yêu cầu nghiệp vụ.
 
-### Học hỏi từ các diễn giả có chuyên môn cao
+### Tham khảo kiến trúc của các nhóm khác
 
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
+Các phần trình bày kiến trúc của những nhóm thực tập giúp em tiếp cận nhiều phương pháp thiết kế và triển khai hệ thống trên AWS. Em có cơ hội tìm hiểu cách kết hợp Strands Agents, Amazon ECS, AWS Fargate, Amazon ECR và Application Load Balancer để xây dựng hệ thống có khả năng mở rộng và đảm bảo bảo mật
 
-### Trải nghiệm kỹ thuật thực tế
+### Giao lưu và trao đổi kiến thức
 
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
-
-### Ứng dụng công cụ hiện đại
-
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
-
-### Kết nối và trao đổi
-
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
+Sự kiện tạo cơ hội để em gặp gỡ các mentor và những thành viên khác trong chương trình thực tập. Thông qua các hoạt động trao đổi và hỏi đáp, em có thể học hỏi thêm kinh nghiệm, mở rộng kiến thức chuyên môn và cải thiện kỹ năng giao tiếp, làm việc nhóm.
 
 ### Bài học rút ra
 
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
+- Kiểm tra quyền truy cập model, Region và quota trước khi triển khai ứng dụng AI.
+- Lựa chọn công nghệ phù hợp với yêu cầu thực tế thay vì chỉ tập trung vào các công nghệ mới.
+- Cân bằng giữa hiệu suất, bảo mật, khả năng mở rộng và chi phí khi thiết kế kiến trúc hệ thống.
+- Hiểu rõ sự khác biệt giữa AI Agent tự trị và workflow cố định để lựa chọn phương án triển khai phù hợp.
+- Chuẩn bị kỹ lưỡng khi trình bày kiến trúc, đặc biệt là luồng dữ liệu, cơ chế bảo mật và phương án xử lý sự cố.
+- Chủ động học hỏi, tiếp nhận phản hồi và vận dụng kiến thức vào các dự án thực tế.
+
 
 ### Một số hình ảnh khi tham gia sự kiện
 
-- Thêm các hình ảnh của các bạn tại đây
+![Hình ảnh sự kiện 1](/images/event1/hinh0.jpg)
 
+![Hình ảnh sự kiện 1](/images/event1/hinh1.jpg)
+
+![Hình ảnh sự kiện 2](/images/event1/hinh2.jpg)
+
+![Hình ảnh sự kiện 3](/images/event1/hinh3.jpg)
+
+![Hình ảnh sự kiện 4](/images/event1/hinh4.jpg)
+
+![Hình ảnh sự kiện 5](/images/event1/hinh5.jpg)
+
+![Hình ảnh sự kiện 6](/images/event1/hinh6.jpg)
 > Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.

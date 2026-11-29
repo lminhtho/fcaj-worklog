@@ -10,15 +10,15 @@ chapter: false
 
 ## Student Information
 
-&emsp; **Full Name:** Tran Binh Minh
+&emsp; **Full Name:** Le Minh Tho
 
-&emsp; **Phone Number:** 0903523399
+&emsp; **Phone Number:** 0978479843
 
-&emsp; **Email:** <minhtb1105@gmail.com>
+&emsp; **Email:** <tholmde170693@fpt.edu.vn>
 
 &emsp; **University:** FPT University
 
-&emsp; **Major:** Artificial Intelligence
+&emsp; **Major:** Software Engineer
 
 &emsp; **Class:** AWS092026
 
@@ -28,7 +28,7 @@ chapter: false
 
 &emsp; **Internship Duration:** From 14/09/2026 to 14/12/2026
 
-![Your profile picture](/images/avatar.png)
+![Your profile picture](/images/myavatar.png)
 
 ## Report Content
 

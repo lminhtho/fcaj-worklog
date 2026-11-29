@@ -6,123 +6,124 @@ chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+# Bài thu hoạch “AWS Student Community Day VietNam 2026”
 
 ## Mục Đích Của Sự Kiện
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+- Chia sẻ kiến thức và kinh nghiệm thực tế về điện toán đám mây, trí tuệ nhân tạo và các công nghệ trên nền tảng AWS.
+- Giới thiệu các giải pháp và xu hướng công nghệ hiện đại trong lĩnh vực Cloud Computing và Generative AI.
+- Giúp sinh viên hiểu rõ hơn về cách ứng dụng các dịch vụ AWS vào quá trình phát triển phần mềm và giải quyết các bài toán thực tế.
+- Tạo cơ hội học hỏi kinh nghiệm chuyên môn từ các diễn giả và chuyên gia công nghệ.
+- Định hướng nghề nghiệp và phát triển các kỹ năng cần thiết trong lĩnh vực Cloud và AI.
+- Kết nối sinh viên đến từ nhiều trường đại học, thúc đẩy tinh thần học hỏi, sáng tạo và chia sẻ kiến thức.
+- Xây dựng và phát triển cộng đồng AWS Student Builder Group tại Việt Nam.
+- Khuyến khích sinh viên chủ động nghiên cứu, thực hành và ứng dụng công nghệ AWS vào các dự án học tập cũng như công việc trong tương lai.
 
-## Danh Sách Diễn Giả
+## Thông tin sự kiện
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+| Hạng mục | Chi tiết |
+| -------- | -------- |
+| Sự kiện | AWS Student Community Day Vietnam 2026 |
+| Thời gian | 21/11/2026 |
+| Địa điểm | Văn phòng AWS Việt Nam, tầng 26, Bitexco Financial Tower, Thành phố Hồ Chí Minh |
+| Đơn vị tổ chức | AWS Student Builder Group |
+| Người chia sẻ | Các diễn giả và chuyên gia trong lĩnh vực Cloud Computing và AI |
+| Người tham dự | Sinh viên các trường đại học, thực tập sinh FCAJ và cộng đồng AWS |
+| Vai trò của em | Người tham dự |
 
 ## Nội Dung Nổi Bật
 
-### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+### 1. Tổng quan về điện toán đám mây và AWS
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+- Tìm hiểu vai trò của điện toán đám mây trong quá trình chuyển đổi số và phát triển các ứng dụng hiện đại.
+- Hiểu được những lợi ích của AWS đối với cá nhân và doanh nghiệp, đặc biệt là khả năng mở rộng, tính linh hoạt, bảo mật và tối ưu chi phí.
+- Nhận thức được tầm quan trọng của việc lựa chọn dịch vụ AWS phù hợp với từng yêu cầu của dự án.
 
-### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+### 2. Trí tuệ nhân tạo và xu hướng công nghệ
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+- Tìm hiểu tiềm năng ứng dụng của Artificial Intelligence (AI) và Generative AI trong học tập, phát triển phần mềm và giải quyết các bài toán thực tế.
+- Nhận thức được vai trò của AI trong việc hỗ trợ lập trình viên nâng cao năng suất và tự động hóa các công việc.
+- Hiểu được tầm quan trọng của việc kết hợp kiến thức lập trình, điện toán đám mây và trí tuệ nhân tạo để đáp ứng nhu cầu phát triển công nghệ hiện nay.
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+### 3. Phát triển kỹ năng và định hướng nghề nghiệp
 
-### Domain-Driven Design (DDD)
+- Tìm hiểu những kiến thức và kỹ năng cần thiết để phát triển sự nghiệp trong lĩnh vực Cloud Computing và Software Engineering.
+- Nhận thức được tầm quan trọng của việc thực hành thông qua các dự án cá nhân, dự án nhóm và các bài lab trên AWS.
+- Xác định định hướng học tập và tìm hiểu các chứng chỉ AWS phù hợp với năng lực và mục tiêu nghề nghiệp.
+- Chú trọng phát triển kỹ năng giao tiếp, làm việc nhóm, tư duy phản biện và giải quyết vấn đề bên cạnh kiến thức chuyên môn.
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
+### 4. Vai trò của cộng đồng AWS Student Builder Group
 
-### Event-Driven Architecture
+- Tìm hiểu vai trò của cộng đồng AWS Student Builder Group trong việc hỗ trợ sinh viên tiếp cận và học tập các công nghệ AWS.
+- Nhận thấy giá trị của việc tham gia các buổi workshop, seminar và hoạt động chia sẻ kiến thức trong cộng đồng.
+- Mở rộng cơ hội kết nối với những sinh viên có cùng đam mê về công nghệ đến từ nhiều trường đại học khác nhau.
+- Khuyến khích tinh thần chủ động học hỏi, chia sẻ kiến thức và cùng nhau phát triển.
 
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
+### 5. Kết nối kiến thức với thực tế
 
-### Compute Evolution
-
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
-
-### Amazon Q Developer
-
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+- Liên hệ những kiến thức đã học tại trường đại học và trong chương trình thực tập FCAJ với các bài toán thực tế.
+- Hiểu được tầm quan trọng của việc thiết kế hệ thống dựa trên yêu cầu nghiệp vụ, hiệu suất, bảo mật và chi phí.
+- Nhận thức được rằng việc học công nghệ không chỉ dừng lại ở lý thuyết mà cần kết hợp với thực hành và trải nghiệm thực tế.
 
 ## Những Gì Học Được
 
-### Tư Duy Thiết Kế
-
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
-
-### Kiến Trúc Kỹ Thuật
-
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
-
-### Chiến Lược Hiện Đại Hóa
-
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
+- Hiểu rõ hơn về vai trò của điện toán đám mây và trí tuệ nhân tạo trong lĩnh vực công nghệ thông tin hiện nay.
+- Mở rộng kiến thức về hệ sinh thái AWS và khả năng ứng dụng các dịch vụ đám mây vào quá trình phát triển phần mềm.
+- Nhận thức được tầm quan trọng của việc lựa chọn công nghệ phù hợp với yêu cầu thực tế của từng dự án.
+- Hiểu được những kỹ năng cần thiết để phát triển nghề nghiệp trong lĩnh vực Cloud Computing, AI và Software Engineering.
+- Có thêm định hướng xây dựng lộ trình học tập, thực hành và tìm hiểu các chứng chỉ AWS trong tương lai.
+- Nâng cao nhận thức về tầm quan trọng của kỹ năng giao tiếp, làm việc nhóm và chia sẻ kiến thức.
+- Hiểu được giá trị của việc tham gia các cộng đồng công nghệ để cập nhật kiến thức và mở rộng mối quan hệ.
+- Có thêm động lực để tiếp tục nghiên cứu, học hỏi và phát triển bản thân trong lĩnh vực công nghệ thông tin.
 
 ## Ứng Dụng Vào Công Việc
 
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
+- Vận dụng kiến thức về AWS vào quá trình thiết kế, phát triển và triển khai các dự án phần mềm.
+- Tìm hiểu và ứng dụng các công cụ AI để hỗ trợ lập trình, phân tích yêu cầu, kiểm thử và xử lý lỗi trong quá trình phát triển ứng dụng.
+- Áp dụng tư duy điện toán đám mây để xây dựng hệ thống có khả năng mở rộng, bảo mật và tối ưu chi phí.
+- Chủ động thực hành các dịch vụ AWS thông qua những dự án cá nhân và dự án trong chương trình thực tập.
+- Xây dựng lộ trình học tập phù hợp với định hướng trở thành Software Engineer, đồng thời nâng cao kiến thức về Cloud Computing.
+- Cải thiện kỹ năng giao tiếp, làm việc nhóm và trình bày ý tưởng trong quá trình thực hiện các dự án.
+- Tích cực tham gia các hoạt động của cộng đồng AWS để cập nhật xu hướng công nghệ và học hỏi kinh nghiệm thực tế.
 
-## Trải nghiệm trong event
+## Trải Nghiệm Trong Sự Kiện
 
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
+### Học hỏi từ các diễn giả
 
-### Học hỏi từ các diễn giả có chuyên môn cao
+Khi tham gia AWS Student Community Day Vietnam 2026, em có cơ hội mở rộng kiến thức về điện toán đám mây, trí tuệ nhân tạo và định hướng phát triển nghề nghiệp trong lĩnh vực công nghệ thông tin. Với góc nhìn của một sinh viên, em nhận thấy việc trang bị kiến thức chuyên môn cần đi đôi với khả năng thực hành, tư duy giải quyết vấn đề và tinh thần chủ động học hỏi.
 
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
+### Giao lưu với sinh viên các trường đại học
 
-### Trải nghiệm kỹ thuật thực tế
+Sự kiện là cơ hội để em tiếp xúc với cộng đồng sinh viên có cùng niềm đam mê về công nghệ. Việc gặp gỡ những người có định hướng học tập và phát triển nghề nghiệp tương tự giúp em có thêm động lực để nâng cao kiến thức, kỹ năng và tích cực tham gia các hoạt động cộng đồng.
 
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
+### Trải nghiệm môi trường cộng đồng AWS
 
-### Ứng dụng công cụ hiện đại
+Thông qua sự kiện, em nhận thấy cộng đồng AWS không chỉ là nơi chia sẻ kiến thức kỹ thuật mà còn là môi trường để sinh viên kết nối, học hỏi và phát triển bản thân. Đây cũng là cơ hội để em hiểu thêm về giá trị của việc xây dựng các mối quan hệ trong lĩnh vực công nghệ thông tin.
 
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
+### Định hướng phát triển bản thân
 
-### Kết nối và trao đổi
+Sau khi tham gia sự kiện, em nhận thức rõ hơn về những kiến thức và kỹ năng cần bổ sung để chuẩn bị cho công việc trong tương lai. Bên cạnh việc nâng cao kỹ năng lập trình, em mong muốn tiếp tục tìm hiểu sâu hơn về AWS, kiến trúc hệ thống và ứng dụng trí tuệ nhân tạo trong phát triển phần mềm.
 
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
+### Bài Học Rút Ra
 
-### Bài học rút ra
+- Chủ động cập nhật kiến thức và các xu hướng công nghệ mới.
+- Kết hợp kiến thức lý thuyết với thực hành thông qua các dự án thực tế.
+- Xây dựng lộ trình học tập và phát triển nghề nghiệp rõ ràng.
+- Không ngừng cải thiện kỹ năng chuyên môn và kỹ năng mềm.
+- Tích cực tham gia các sự kiện và cộng đồng công nghệ để mở rộng kiến thức và các mối quan hệ.
+- Lựa chọn công nghệ dựa trên yêu cầu thực tế, hiệu suất, bảo mật và chi phí.
+- Duy trì tinh thần học hỏi, sáng tạo và sẵn sàng thích nghi với sự thay đổi của công nghệ.
 
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
-
+> Nhìn chung, AWS Student Community Day Vietnam 2026 không chỉ mang đến cho em cơ hội mở rộng kiến thức về công nghệ mà còn giúp em có thêm động lực, định hướng nghề nghiệp và nhận thức rõ hơn về giá trị của việc học hỏi từ cộng đồng. Đây là một trải nghiệm ý nghĩa trong quá trình học tập và thực tập, góp phần giúp em chuẩn bị tốt hơn cho con đường trở thành một Software Engineer trong tương lai.
 ### Một số hình ảnh khi tham gia sự kiện
 
-- Thêm các hình ảnh của các bạn tại đây
+
+![Hình ảnh sự kiện 1](/images/event2/hinh1.jpg)
+
+![Hình ảnh sự kiện 1](/images/event2/hinh2.jpg)
+
+![Hình ảnh sự kiện 2](/images/event2/hinh3.jpg)
+
+![Hình ảnh sự kiện 3](/images/event2/hinh4.jpg)
 
 > Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
