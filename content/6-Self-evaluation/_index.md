@@ -1,60 +1,66 @@
+
 ---
 title: "Self-Assessment"
-date: 2024-01-01
+date: 2026-11-29
 weight: 6
 chapter: false
 pre: " <b> 6. </b> "
 ---
 
-During my internship at **Amazon Web Services Vietnam Co., Ltd.** (the **Workforce Bootcamp – First Cloud AI Journey** program) from **14/09/2026** to **14/12/2026**, I had the opportunity to learn, practice, and apply the knowledge acquired in school to a real-world working environment.
+Throughout my internship at **Amazon Web Services Vietnam Company Limited** (the **Workforce Bootcamp – First Cloud AI Journey** program) from **September 14, 2026** to **December 14, 2026**, I had the opportunity to learn, develop my skills, and apply the knowledge acquired at university to a real-world working environment.
 
-I participated in building **Student Flea Market (Student Market)** — a secondhand marketplace for students with a Next.js frontend, an ASP.NET Core backend, and serverless infrastructure on AWS — from architecture design and Infrastructure as Code to production deployment, security, monitoring, and cost optimization. Through this project, I improved my skills in **full-stack development, cloud architecture design, AWS security, system operations, technical documentation, and teamwork**.
+Through the internship program, I gained exposure to various AWS services and developed my knowledge of cloud computing, storage, AWS infrastructure, service deployment, cost optimization, and efficient resource management.
 
-In terms of work ethic, I always strived to complete tasks well, complied with workplace regulations, and actively engaged with colleagues to improve work efficiency.
+In addition to learning and practicing with AWS services, I participated in the development of **Student Flea Market (Student Market)** — a marketplace platform for students to buy, sell, and exchange second-hand items. During the project, I explored the source code structure, set up the development environment, configured database connections, developed the shopping cart feature, and worked on address input and map-based location selection features to support product purchases and exchanges.
 
-### Technologies applied in the project
+Regarding my professional attitude, I always made an effort to complete assigned tasks, comply with company regulations, and actively seek guidance from mentors whenever I encountered difficulties. Their enthusiastic support helped me overcome technical challenges and carry out my tasks more effectively.
 
-| Area | Technologies | What I accomplished |
-|---|---|---|
-| Frontend | Next.js 16, React 19, TypeScript, Tailwind CSS, shadcn/ui, TanStack Query, Zustand, React Hook Form, Zod | Built a responsive marketplace UI, managed server/client state, validated forms, used static export, and deployed on Vercel. |
-| Backend | ASP.NET Core 8, Entity Framework Core, Npgsql, JWT, FluentValidation, Mapster, Serilog, SignalR | Structured the solution with Clean Architecture (API, Application, Domain, Infrastructure); implemented JWT + refresh tokens, email OTP, Google sign-in, realtime chat, and automated tests. |
-| Database | PostgreSQL on Supabase | Designed the data model, ran EF Core migrations, connected Lambda through the transaction pooler, and backed up with `pg_dump`. |
-| Compute & API | AWS Lambda, Amazon API Gateway (HTTP API) | Ran the whole .NET API on Lambda and configured CORS and throttling. |
-| Media | Amazon S3, ImageProcessor Lambda (Magick.NET), Amazon CloudFront (OAC) | Direct uploads with presigned URLs, event-driven WebP conversion, and CDN delivery from a private bucket. |
-| Security | AWS WAF, SSM Parameter Store + KMS, IAM, IAM Access Analyzer, AWS CloudTrail | Put the API behind CloudFront + WAF with an origin-verify header, moved secrets to SecureString, applied least privilege, and enabled an audit trail. |
-| Monitoring | Amazon CloudWatch, Amazon SNS, Amazon SQS | Structured logs, alarms for errors/throttles/duration, a failure queue for image processing, and email alerts. |
-| Containers | Amazon ECS Fargate, Application Load Balancer, Amazon ECR, AWS CodeBuild, Docker | Ran the SignalR hub on ARM64 Fargate, built images on CodeBuild, and allowed the ALB to accept traffic only from CloudFront. |
-| IaC & DevOps | AWS SAM, AWS CloudFormation, LocalStack, PowerShell, Git/GitHub | Wrote the media, API, WAF, realtime, and build stacks; emulated S3/Lambda locally with LocalStack; scripted deploy and teardown. |
-| Cost | AWS Budgets, Cost Explorer | Tracked the $170 credit, chose Vercel/Supabase over Amplify/RDS, and enabled the realtime stack only for demos. |
+### Technologies Applied in the Project
 
-To objectively reflect on my internship period, I would like to evaluate myself based on the following criteria:
+| **Category** | **Technologies** | **Knowledge and Tasks Completed** |
+| :--- | :--- | :--- |
+| Frontend | Next.js, React, TypeScript, Tailwind CSS, Zustand | Explored the Frontend structure, developed the shopping cart feature, implemented product addition and removal, updated the user interface, and managed shopping cart data. |
+| Backend | ASP.NET Core 8, C#, Entity Framework Core, Clean Architecture | Explored the Backend architecture, configured the API development environment, resolved database connection issues, and added location data to support transaction features. |
+| Database | PostgreSQL, Entity Framework Core, SQL | Installed and configured PostgreSQL, created databases, configured connection strings, performed migrations, and resolved authentication issues. |
+| Maps and Addresses | Google Maps, Geolocation API, Latitude, Longitude | Developed an address input interface, implemented map-based location selection, retrieved GPS coordinates, and enabled addresses to be opened in Google Maps. |
+| Compute | Amazon EC2, AWS Lambda | Learned about virtual servers, Serverless Computing, and application deployment on AWS. |
+| Networking | Amazon VPC, Subnet, Route Table, Internet Gateway, NAT Gateway, Security Group | Learned and practiced building virtual networks, configuring Public and Private Subnets, setting up routing, and controlling network connectivity. |
+| Storage | Amazon S3, Amazon EBS | Learned about storage services, data management, and resource access permissions on AWS. |
+| Cloud Database | Amazon RDS | Learned how to deploy databases on AWS, configure Security Groups, and establish application connections. |
+| Security | AWS IAM, MFA, Security Group, AWS KMS, .NET User Secrets | Learned about identity management, access control, account security, and the protection of sensitive application configuration data. |
+| Monitoring and Cost Management | Amazon CloudWatch, AWS Budgets, AWS Cost Explorer, AWS Billing | Learned how to monitor resources, review incurred costs, and manage AWS usage budgets. |
+| Infrastructure as Code | AWS CloudFormation, AWS CDK, AWS SAM | Learned about managing and deploying infrastructure through code and automating resource creation and removal. |
+| DevOps and Source Code Management | Git, GitHub, AWS CLI, PowerShell | Cloned repositories, managed branches, reviewed changes, committed and pushed source code, and used command-line tools during development. |
+| Technical Documentation | Hugo, Markdown, GitHub | Developed and updated the Worklog website, prepared bilingual reports, documented learning progress, and resolved Hugo version compatibility issues. |
+| Development Tools | Visual Studio Code, Node.js, npm, .NET SDK | Set up the Full-stack development environment, installed dependencies, built applications, and ran applications on localhost. |
+
+To objectively reflect on my internship experience, I would like to evaluate my performance based on the following criteria:
 
 | No. | Criteria | Description | Good | Fair | Average |
 | --- | --- | --- | --- | --- | --- |
-| 1 | **Professional knowledge & skills** | Understanding of the field, applying knowledge in practice, proficiency with tools, work quality | ✅ | ☐ | ☐ |
-| 2 | **Ability to learn** | Ability to absorb new knowledge and learn quickly | ☐ | ✅ | ☐ |
-| 3 | **Proactiveness** | Taking initiative, seeking out tasks without waiting for instructions | ✅ | ☐ | ☐ |
-| 4 | **Sense of responsibility** | Completing tasks on time and ensuring quality | ✅ | ☐ | ☐ |
-| 5 | **Discipline** | Adhering to schedules, rules, and work processes | ☐ | ☐ | ✅ |
-| 6 | **Progressive mindset** | Willingness to receive feedback and improve oneself | ☐ | ✅ | ☐ |
-| 7 | **Communication** | Presenting ideas and reporting work clearly | ☐ | ✅ | ☐ |
-| 8 | **Teamwork** | Working effectively with colleagues and participating in teams | ✅ | ☐ | ☐ |
-| 9 | **Professional conduct** | Respecting colleagues, partners, and the work environment | ✅ | ☐ | ☐ |
-| 10 | **Problem-solving skills** | Identifying problems, proposing solutions, and showing creativity | ☐ | ✅ | ☐ |
-| 11 | **Contribution to project/team** | Work effectiveness, innovative ideas, recognition from the team | ✅ | ☐ | ☐ |
-| 12 | **Overall** | General evaluation of the entire internship period | ✅ | ☐ | ☐ |
+| 1 | **Professional Knowledge and Technical Skills** | Understanding of the industry, practical application of knowledge, proficiency with tools, and quality of work | ☐ | ✅ | ☐ |
+| 2 | **Learning Ability** | Ability to acquire new knowledge and learn quickly | ☐ | ✅ | ☐ |
+| 3 | **Proactiveness** | Independently researching and taking on tasks without waiting for instructions | ✅ | ☐ | ☐ |
+| 4 | **Sense of Responsibility** | Completing assigned tasks on time and ensuring work quality | ✅ | ☐ | ☐ |
+| 5 | **Discipline** | Compliance with working hours, company regulations, and work procedures | ☐ | ✅ | ☐ |
+| 6 | **Willingness to Improve** | Willingness to receive feedback and continuously improve | ☐ | ✅ | ☐ |
+| 7 | **Communication Skills** | Clearly presenting ideas and reporting work progress | ☐ | ☐ | ✅ |
+| 8 | **Teamwork** | Working effectively with colleagues and participating in team activities | ☐ | ✅ | ☐ |
+| 9 | **Professional Conduct** | Showing respect for colleagues, partners, and the working environment | ✅ | ☐ | ☐ |
+| 10 | **Problem-Solving Skills** | Identifying problems, proposing solutions, and demonstrating creativity | ☐ | ✅ | ☐ |
+| 11 | **Contribution to the Project/Organization** | Work effectiveness, improvement initiatives, and recognition from team members | ✅ | ☐ | ☐ |
+| 12 | **Overall Performance** | Overall assessment of the entire internship period | ☐ | ✅ | ☐ |
 
 ### Strengths
 
-* Understood how to design a complete serverless system on AWS and deploy it to production with Infrastructure as Code.
-* Weighed cost when choosing the architecture (Vercel, Supabase, and Lambda instead of Amplify, RDS, and EC2) to fit the credit budget.
-* Focused on security: private buckets, secrets in SSM, WAF, least privilege, and an audit trail.
-* Kept a complete worklog and deployment/operations documentation that the team can follow.
+* Demonstrated a proactive attitude toward learning, researching, and exploring new technologies in cloud computing and software development.
+* Able to apply knowledge of AWS services such as EC2, VPC, RDS, IAM, and CloudWatch during hands-on practice.
+* Able to read and understand existing source code, develop shopping cart functionality, and explore solutions for integrating maps and transaction addresses into the Student Flea Market project.
+* Demonstrated awareness of account security, resource management, and AWS service cost control.
 
-### Needs Improvement
+### Areas for Improvement
 
-* Strengthen discipline and strictly comply with the rules and schedules of the company or any organization.
-* Improve problem-solving by analyzing technical limits earlier (for example, SignalR cannot run on API Gateway + Lambda) instead of discovering them after deployment.
-* Add end-to-end and integration tests for real flows (Google sign-in, image upload, two-user chat) before release.
-* Track technology lifecycles (the `dotnet8` runtime end of support, container image vulnerabilities) and update in time.
-* Communicate better in daily work: report progress and agree on changes with the team before merging.
+* Improve self-discipline and strictly comply with company regulations, working hours, and the policies of any organization I may join in the future.
+* Improve problem-solving skills by analyzing and understanding feature workflows before starting implementation, rather than addressing issues only after they arise during development.
+* Improve programming skills, code quality, and the ability to clearly present ideas and technical solutions during work.
+* Monitor AWS operating costs daily and proactively identify services that may incur charges, rather than investigating them only after costs have been incurred.

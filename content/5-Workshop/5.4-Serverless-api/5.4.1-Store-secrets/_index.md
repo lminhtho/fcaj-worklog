@@ -1,6 +1,6 @@
 ---
 title : "Store secrets in SSM Parameter Store"
-date : 2024-01-01
+date : 2026-11-21
 weight : 1
 chapter : false
 pre : " <b> 5.4.1 </b> "
