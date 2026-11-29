@@ -6,20 +6,22 @@ chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-# Event Report: "Amazon Bedrock Knowledge Sharing Session with FCAJ Mentors"
+
+
+# Event Report – Amazon Bedrock Sharing Session with FCAJ Mentors
 
 ## Event Objectives
 
-- Introduce Amazon Bedrock and how to build Generative AI applications on AWS.
-- Provide guidance on selecting and invoking foundation models securely while maintaining cost control.
-- Explain Retrieval-Augmented Generation (RAG) using Knowledge Bases, Guardrails, and agents.
-- Provide opportunities for internship teams to present their project architectures and receive feedback.
+- Learn about Amazon Bedrock and how Generative AI can be applied on AWS.
+- Understand how to choose suitable AI models based on project requirements and optimize usage costs.
+- Become familiar with technologies such as Knowledge Bases, Guardrails, and AI Agents.
+- Provide opportunities for internship teams to present their project architectures and receive feedback from mentors.
 
 ## Event Information
 
-| Category | Details |
-| -------- | -------- |
-| Event | Amazon Bedrock Knowledge Sharing Session |
+| **Category** | **Details** |
+| :--- | :--- |
+| Event | Amazon Bedrock Sharing Session |
 | Date | November 14, 2026 |
 | Location | AWS Vietnam Office, Ho Chi Minh City |
 | Speakers | FCAJ Mentors |
@@ -28,76 +30,84 @@ pre: " <b> 4.1. </b> "
 
 ## Key Highlights
 
-### 1. Introduction to Amazon Bedrock
+### 1. Learning about Amazon Bedrock
 
-- A fully managed, serverless service that provides a unified API to access multiple foundation models from Amazon (Amazon Nova) and other providers, including Anthropic, Meta, Mistral AI, and Cohere.
-- Supports token-based pricing through on-demand inference, as well as batch inference and provisioned throughput for large and consistent workloads.
-- Prompts and generated outputs are not used to train models or shared with model providers.
+During the sharing session, the mentors introduced Amazon Bedrock, an AWS service that helps developers build Generative AI applications without having to manage the underlying infrastructure.
 
-### 2. Model Selection
+Through Amazon Bedrock, users can access various AI models from different providers, such as Amazon, Anthropic, and Meta.
 
-- Compare model quality, latency, input and output pricing per million tokens, context window size, supported input types (text, images, and documents), and tool-use capabilities.
-- Review model cards to understand supported AWS Regions and inference types. Some models are only available through cross-Region inference profiles, such as APAC profiles, which route requests across AWS Regions within the same geographical area.
-- Request model access and check service quotas at the beginning of the project rather than waiting until the final development stage.
+The mentors also explained how to choose suitable models based on usage requirements, response speed, output quality, and cost. These are important factors to consider before integrating AI into a real-world project.
 
-### 3. Invoking Models Using the Converse API
+### 2. Integrating AI into Applications
 
-- Provides a consistent request format across supported models, including system prompts, messages, inference parameters (temperature and maximum tokens), and tools.
-- Tool use allows models to return structured JSON that applications can validate instead of relying on unstructured text.
-- Prompt caching enables the reuse of long and repetitive context, such as system prompts and documents, to reduce costs and latency.
-- Streaming through ConverseStream is suitable for chat-based user interfaces.
+I learned about the Converse API, which helps developers interact more easily with AI models on Amazon Bedrock.
 
-### 4. AI Agents
+The mentors also introduced several useful features:
 
-- Amazon Bedrock Agents and Amazon Bedrock AgentCore support running AI agents on AWS, while open-source frameworks such as Strands Agents allow developers to build agents through code.
-- There are trade-offs between autonomous agents and predefined workflows. Autonomous agents provide greater flexibility, while predefined workflows, such as AWS Step Functions, are easier to test, audit, and manage in terms of cost.
+- Prompt Caching helps reduce costs and processing time for repeated content.
+- Streaming allows results to be displayed gradually as the AI generates its response.
+- Knowledge Bases help AI access additional information from data sources.
+- Guardrails help control the input and output content of AI applications.
 
-### 5. Project Architecture Presentations
+Through this session, I gained a better understanding of how AI can be integrated into software applications and what developers should consider when using these technologies.
 
-- Internship teams presented the AWS architectures of their projects. Many designs deployed agents developed using Strands Agents on Amazon ECS with AWS Fargate in private subnets, stored container images in Amazon ECR, used an Application Load Balancer as the entry point, and integrated monitoring tools such as Langfuse.
-- Each presentation was followed by a Q&A session covering data flow, security, and architectural costs. These discussions helped me understand the key aspects that evaluators consider when reviewing system architecture diagrams.
+### 3. Learning about AI Agents
 
-## Lessons Learned
+The mentors introduced Amazon Bedrock Agents, Amazon Bedrock AgentCore, and Strands Agents for building AI Agents that can help automate tasks.
 
-- Gained a better understanding of how Amazon Bedrock supports the development of Generative AI applications through foundation models without requiring infrastructure management.
-- Learned how to select suitable models based on project requirements, including quality, cost, latency, data processing capabilities, and tool-use support.
-- Understood how to use the Converse API, Prompt Caching, and Streaming to optimize performance, costs, and user experience.
-- Gained knowledge of the roles of Amazon Bedrock Agents, Amazon Bedrock AgentCore, and Strands Agents in building and deploying AI agents on AWS.
-- Understood the differences between autonomous AI agents and predefined workflows, enabling me to select appropriate solutions based on business requirements.
-- Learned how to design AWS architectures through practical project presentations, particularly by combining Amazon ECS, AWS Fargate, Amazon ECR, and Application Load Balancer.
-- Improved my ability to analyze, evaluate, and present system architecture diagrams based on security, performance, scalability, and cost optimization.
-- Acquired additional knowledge and practical experience that can be applied to the development of AI applications on AWS in the future.
+These technologies were quite new to me. Although I do not have much hands-on experience with them yet, the session helped me understand the basic concepts and gave me a direction for further learning.
 
-## Application to Work
+### 4. Exploring Other Teams' Project Architectures
 
-- Apply Amazon Bedrock to develop Generative AI applications such as chatbots, virtual assistants, and automated information processing systems.
-- Select appropriate foundation models based on project requirements to balance quality, performance, and operational costs.
-- Use the Converse API, Prompt Caching, and Streaming to optimize AI integration into applications.
-- Apply Amazon Bedrock AgentCore and Strands Agents to build AI agents that support business process automation.
-- Utilize knowledge of Amazon ECS, AWS Fargate, Amazon ECR, and Application Load Balancer to design and deploy applications on AWS.
-- Prioritize security, scalability, system monitoring, and cost optimization throughout the software development process.
-- Apply insights gained from project presentations and Q&A sessions to improve my system architecture design, analysis, and presentation skills in practical projects.
+In addition to the knowledge-sharing session, internship teams had the opportunity to present their project architecture diagrams.
+
+Through these presentations, I learned more about how services such as Amazon ECS, AWS Fargate, Amazon ECR, and Application Load Balancer can work together to deploy applications on AWS.
+
+After each presentation, the mentors asked questions and provided feedback on system operations, security, and costs. This helped me learn from other teams and recognize important factors to consider when designing the architecture for my own team's project.
+
+## What I Learned
+
+- Gained a basic understanding of Amazon Bedrock and how it can be applied to software development.
+- Learned about the factors to consider when selecting an AI model.
+- Gained additional knowledge about AI Agents and AI integration in applications.
+- Better understood how different AWS services can work together in a real-world system.
+- Recognized the importance of checking access permissions, service limits, and costs before deployment.
+- Learned how to present and analyze system architecture diagrams by observing other internship teams.
+
+## Application to My Work
+
+As a Software Engineering student, I do not have much experience with AI and cloud computing. However, this sharing session gave me new ideas about combining these technologies with software development.
+
+For my team's Student Flea Market project, I believe Amazon Bedrock could be explored in the future to develop features such as:
+
+- A chatbot to answer users' questions.
+- AI-assisted product descriptions for sellers.
+- Product search using natural language.
+
+In addition, the mentors' feedback on system architecture, security, and costs provided me with useful knowledge that I can apply to the development of our current project.
 
 ## Event Experience
 
-Through the knowledge shared by the mentors, I gained a better understanding of how to use Amazon Bedrock to build Generative AI applications. Practical examples helped me understand how to select appropriate foundation models, optimize costs, and deploy AI agents based on specific business requirements.
+What I enjoyed most about the sharing session was discovering new technologies and listening to project presentations from other internship teams.
 
-### Learning from Other Teams' Architectures
+Each team had its own approach to choosing technologies and designing system architectures. This allowed me to learn different ways of solving problems that I had not previously considered.
 
-The architecture presentations by other internship teams allowed me to explore different approaches to designing and deploying systems on AWS. I had the opportunity to learn how Strands Agents, Amazon ECS, AWS Fargate, Amazon ECR, and Application Load Balancer can be combined to build scalable and secure systems.
+Besides gaining technical knowledge, I also had the opportunity to interact with mentors and other interns. Their experiences and feedback helped me better understand AWS services and how they can be applied in practice.
 
-### Networking and Knowledge Sharing
+## Lessons Learned
 
-The event provided an opportunity to meet mentors and other members of the internship program. Through discussions and Q&A sessions, I was able to learn from others' experiences, expand my technical knowledge, and improve my communication and teamwork skills.
+- Understand the project requirements and system workflows before starting implementation.
+- Check AWS service permissions and limits early to avoid spending unnecessary time resolving issues later.
+- Choose technologies that meet project requirements while considering operating costs.
+- Actively seek guidance from mentors when facing unfamiliar technical problems.
+- Be willing to learn and receive feedback from team members and other internship teams.
 
-### Key Takeaways
+## Conclusion
 
-- Verify model access permissions, supported AWS Regions, and service quotas before deploying AI applications.
-- Select technologies based on practical requirements rather than focusing solely on emerging technologies.
-- Maintain a balance between performance, security, scalability, and cost when designing system architectures.
-- Understand the differences between autonomous AI agents and predefined workflows to select appropriate implementation approaches.
-- Prepare thoroughly when presenting system architectures, particularly regarding data flow, security mechanisms, and incident-handling strategies.
-- Actively seek knowledge, accept constructive feedback, and apply what I have learned to practical projects.
+The Amazon Bedrock sharing session was a valuable experience during my internship at AWS. It helped me expand my knowledge of AI and cloud computing while gaining a better understanding of system architecture.
+
+I hope to have more opportunities to participate in similar sessions, continue learning, and apply the knowledge I have gained to future projects.
+
 
 ### Photos from the Event
 

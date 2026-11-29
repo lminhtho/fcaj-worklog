@@ -6,98 +6,108 @@ chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-# Bài thu hoạch “Buổi chia sẻ về Amazon Bedrock cùng các mentor FCAJ”
 
-## Mục Đích Của Sự Kiện
 
-- Giới thiệu Amazon Bedrock và cách xây dựng ứng dụng AI tạo sinh trên AWS.
-- Hướng dẫn chọn và gọi foundation model an toàn, kiểm soát được chi phí.
-- Giải thích RAG (retrieval-augmented generation) với Knowledge Bases, Guardrails và agent.
-- Tạo cơ hội để các nhóm thực tập trình bày kiến trúc dự án và nhận góp ý.
+# Bài thu hoạch – Buổi chia sẻ về Amazon Bedrock cùng các mentor FCAJ
+
+## Mục đích của sự kiện
+
+- Tìm hiểu về Amazon Bedrock và cách ứng dụng Generative AI trên AWS.
+- Tìm hiểu cách lựa chọn mô hình AI phù hợp với nhu cầu của dự án và tối ưu chi phí sử dụng.
+- Làm quen với các công nghệ như Knowledge Bases, Guardrails và AI Agent.
+- Tạo cơ hội cho các nhóm thực tập trình bày kiến trúc dự án và nhận góp ý từ các mentor.
 
 ## Thông tin sự kiện
 
-| Hạng mục | Chi tiết |
-| -------- | -------- |
-| Sự kiện | Buổi chia sẻ kiến thức Amazon Bedrock|
-| Thời gian | 14/11/2026 | 
+| **Hạng mục** | **Chi tiết** |
+| :--- | :--- |
+| Sự kiện | Buổi chia sẻ kiến thức về Amazon Bedrock |
+| Thời gian | 14/11/2026 |
 | Địa điểm | Văn phòng AWS Việt Nam, Thành phố Hồ Chí Minh |
 | Người chia sẻ | Các mentor FCAJ |
 | Người tham dự | Thực tập sinh FCAJ |
-| Vai trò của em | 	Người tham dự |
+| Vai trò của em | Người tham dự |
 
-## Nội Dung Nổi Bật
+## Nội dung nổi bật
 
-### 1. Amazon Bedrock là gì
+### 1. Tìm hiểu về Amazon Bedrock
 
-- Dịch vụ managed, serverless: một API để dùng nhiều foundation model của Amazon (Amazon Nova) và các nhà cung cấp khác (Anthropic, Meta, Mistral AI, Cohere…).
-- Trả tiền theo token (on-demand), hoặc dùng batch inference và provisioned throughput cho khối lượng lớn, ổn định.
-- Prompt và kết quả không được dùng để huấn luyện model và không chia sẻ cho nhà cung cấp model.
+Trong buổi chia sẻ, các anh chị mentor đã giới thiệu về Amazon Bedrock, một dịch vụ của AWS giúp lập trình viên xây dựng các ứng dụng Generative AI mà không cần trực tiếp quản lý cơ sở hạ tầng.
 
-### 2. Chọn model
+Thông qua Amazon Bedrock, người dùng có thể tiếp cận nhiều mô hình AI từ các nhà cung cấp khác nhau như Amazon, Anthropic và Meta.
 
-- So sánh chất lượng, độ trễ, giá mỗi 1 triệu token vào/ra, cửa sổ ngữ cảnh, loại đầu vào (văn bản, ảnh, tài liệu) và khả năng tool use.
-- Đọc model card để biết Region và kiểu inference: một số model chỉ có qua cross-Region inference profile (ví dụ profile APAC), chuyển request giữa các Region trong cùng khu vực địa lý.
-- Xin quyền model và kiểm tra quota ngay từ đầu dự án, không để đến cuối.
+Các mentor cũng chia sẻ về cách lựa chọn mô hình dựa trên nhu cầu sử dụng, tốc độ phản hồi, chất lượng kết quả và chi phí. Đây là những yếu tố cần cân nhắc trước khi tích hợp AI vào một dự án thực tế.
 
-### 3. Gọi model bằng Converse API
+### 2. Cách tích hợp AI vào ứng dụng
 
-- Một định dạng request cho mọi model: system prompt, messages, tham số suy luận (temperature, số token tối đa) và tool.
-- Tool use cho phép model trả JSON mà chương trình kiểm tra được, thay vì văn bản tự do.
-- Prompt caching dùng lại phần ngữ cảnh dài, lặp lại (system prompt, tài liệu) để giảm chi phí và độ trễ.
-- Streaming (ConverseStream) phù hợp giao diện dạng chat.
+Em được tìm hiểu thêm về Converse API, một công cụ giúp lập trình viên dễ dàng tương tác với các mô hình AI trên Amazon Bedrock.
 
-### 4. Agent
+Bên cạnh đó, các mentor cũng giới thiệu một số tính năng hữu ích như:
 
-- Amazon Bedrock Agents và Amazon Bedrock AgentCore để chạy agent trên AWS; các framework mã nguồn mở như Strands Agents để viết agent bằng code.
-- Đánh đổi: agent tự trị linh hoạt hơn, còn luồng xử lý cố định (ví dụ AWS Step Functions) dễ kiểm thử, kiểm toán và kiểm soát chi phí hơn.
+- Prompt Caching giúp giảm chi phí và thời gian xử lý những nội dung lặp lại.
+- Streaming giúp hiển thị kết quả dần trong quá trình AI phản hồi.
+- Knowledge Bases giúp AI khai thác thêm thông tin từ các nguồn dữ liệu.
+- Guardrails giúp kiểm soát nội dung đầu vào và đầu ra của ứng dụng AI.
 
-### 5. Các nhóm trình bày kiến trúc
+Qua phần chia sẻ này, em hiểu thêm về cách tích hợp AI vào phần mềm cũng như những vấn đề cần lưu ý trong quá trình sử dụng.
 
-- Các nhóm thực tập trình bày kiến trúc AWS của dự án. Nhiều thiết kế chạy agent viết bằng Strands Agents trên Amazon ECS với Fargate trong subnet private, image lưu ở Amazon ECR, phía trước là Application Load Balancer, kèm công cụ theo dõi như Langfuse.
-- Sau mỗi phần trình bày là hỏi đáp về luồng dữ liệu, bảo mật và chi phí của thiết kế, giúp em thấy người chấm quan tâm điều gì ở một sơ đồ kiến trúc.
+### 3. Tìm hiểu về AI Agent
 
-## Những Gì Học Được
-- Hiểu được cách Amazon Bedrock hỗ trợ xây dựng ứng dụng Generative AI thông qua các foundation model mà không cần quản lý cơ sở hạ tầng.
-- Biết cách lựa chọn model phù hợp với yêu cầu dự án dựa trên chất lượng, chi phí, độ trễ, khả năng xử lý dữ liệu và hỗ trợ tool use.
-- Hiểu được cách sử dụng Converse API, Prompt Caching và Streaming để tối ưu hiệu suất, chi phí và trải nghiệm người dùng.
-- Nắm được vai trò của Amazon Bedrock Agents, Amazon Bedrock AgentCore và Strands Agents trong việc xây dựng và triển khai AI Agent trên AWS.
-- Hiểu được sự khác biệt giữa AI Agent tự trị và quy trình xử lý cố định, từ đó lựa chọn giải pháp phù hợp với yêu cầu nghiệp vụ.
-- Học hỏi cách thiết kế kiến trúc AWS thông qua các phần trình bày thực tế, đặc biệt là việc kết hợp Amazon ECS, AWS Fargate, Amazon ECR và Application Load Balancer.
-- Nâng cao khả năng phân tích, đánh giá và trình bày sơ đồ kiến trúc hệ thống dựa trên các yếu tố bảo mật, hiệu suất, khả năng mở rộng và tối ưu chi phí.
-- Tích lũy thêm kiến thức và kinh nghiệm thực tế để áp dụng vào quá trình phát triển các ứng dụng AI trên nền tảng AWS trong tương lai.
+Các mentor đã giới thiệu về Amazon Bedrock Agents, Amazon Bedrock AgentCore và Strands Agents trong việc xây dựng các AI Agent có khả năng hỗ trợ tự động hóa công việc.
 
+Đây là những công nghệ khá mới đối với em. Tuy chưa có nhiều kinh nghiệm thực hành, buổi chia sẻ đã giúp em hiểu được những khái niệm cơ bản và có thêm định hướng để tìm hiểu trong tương lai.
 
-## Ứng Dụng Vào Công Việc
+### 4. Tham khảo kiến trúc dự án của các nhóm
 
-- Áp dụng Amazon Bedrock để phát triển các ứng dụng Generative AI như chatbot, trợ lý ảo và hệ thống hỗ trợ xử lý thông tin tự động.
-- Lựa chọn foundation model phù hợp với yêu cầu của dự án nhằm cân bằng giữa chất lượng, hiệu suất và chi phí vận hành.
-- Sử dụng Converse API, Prompt Caching và Streaming để tối ưu quá trình tích hợp AI vào ứng dụng.
-- Áp dụng Amazon Bedrock AgentCore và Strands Agents để xây dựng AI Agent hỗ trợ tự động hóa các quy trình nghiệp vụ.
-- Vận dụng kiến thức về Amazon ECS, AWS Fargate, Amazon ECR và Application Load Balancer để thiết kế và triển khai ứng dụng trên AWS.
-- Chú trọng các yếu tố bảo mật, khả năng mở rộng, giám sát hệ thống và tối ưu chi phí trong quá trình phát triển phần mềm.
-- Áp dụng kinh nghiệm từ các phần trình bày và hỏi đáp để cải thiện kỹ năng thiết kế, phân tích và trình bày kiến trúc hệ thống trong các dự án thực tế.
+Ngoài phần chia sẻ kiến thức, các nhóm thực tập còn có cơ hội trình bày sơ đồ kiến trúc dự án của mình.
 
-## Trải nghiệm trong event
+Thông qua phần trình bày của các nhóm, em được tìm hiểu thêm về cách kết hợp các dịch vụ như Amazon ECS, AWS Fargate, Amazon ECR và Application Load Balancer để triển khai ứng dụng trên AWS.
 
-Thông qua những chia sẻ của các mentor, em hiểu rõ hơn về cách sử dụng Amazon Bedrock để xây dựng các ứng dụng Generative AI. Những ví dụ thực tế giúp em nắm bắt được cách lựa chọn foundation model, tối ưu chi phí và triển khai AI Agent phù hợp với từng yêu cầu nghiệp vụ.
+Sau mỗi phần trình bày, các mentor đưa ra những câu hỏi và góp ý về cách vận hành hệ thống, bảo mật và chi phí. Qua đó, em có thể học hỏi thêm kinh nghiệm và nhận ra những vấn đề cần lưu ý khi thiết kế kiến trúc cho dự án của nhóm mình.
 
-### Tham khảo kiến trúc của các nhóm khác
+## Những gì học được
 
-Các phần trình bày kiến trúc của những nhóm thực tập giúp em tiếp cận nhiều phương pháp thiết kế và triển khai hệ thống trên AWS. Em có cơ hội tìm hiểu cách kết hợp Strands Agents, Amazon ECS, AWS Fargate, Amazon ECR và Application Load Balancer để xây dựng hệ thống có khả năng mở rộng và đảm bảo bảo mật
+- Hiểu được Amazon Bedrock là gì và cách ứng dụng dịch vụ này vào quá trình phát triển phần mềm.
+- Biết được những yếu tố cần cân nhắc khi lựa chọn mô hình AI.
+- Có thêm kiến thức về AI Agent và cách tích hợp AI vào ứng dụng.
+- Hiểu thêm về cách kết hợp các dịch vụ AWS trong một hệ thống thực tế.
+- Nhận thức được tầm quan trọng của việc kiểm tra quyền truy cập, giới hạn dịch vụ và chi phí trước khi triển khai.
+- Học hỏi thêm cách trình bày và phân tích sơ đồ kiến trúc từ các nhóm thực tập khác.
 
-### Giao lưu và trao đổi kiến thức
+## Ứng dụng vào công việc
 
-Sự kiện tạo cơ hội để em gặp gỡ các mentor và những thành viên khác trong chương trình thực tập. Thông qua các hoạt động trao đổi và hỏi đáp, em có thể học hỏi thêm kinh nghiệm, mở rộng kiến thức chuyên môn và cải thiện kỹ năng giao tiếp, làm việc nhóm.
+Là sinh viên ngành Kỹ thuật phần mềm, em chưa có nhiều kinh nghiệm về AI và điện toán đám mây. Tuy nhiên, qua buổi chia sẻ, em có thêm nhiều ý tưởng về việc kết hợp những công nghệ này vào các dự án phần mềm.
 
-### Bài học rút ra
+Đối với dự án Student Flea Market của nhóm, em nhận thấy Amazon Bedrock có thể được tìm hiểu và áp dụng trong tương lai để phát triển một số chức năng như:
 
-- Kiểm tra quyền truy cập model, Region và quota trước khi triển khai ứng dụng AI.
-- Lựa chọn công nghệ phù hợp với yêu cầu thực tế thay vì chỉ tập trung vào các công nghệ mới.
-- Cân bằng giữa hiệu suất, bảo mật, khả năng mở rộng và chi phí khi thiết kế kiến trúc hệ thống.
-- Hiểu rõ sự khác biệt giữa AI Agent tự trị và workflow cố định để lựa chọn phương án triển khai phù hợp.
-- Chuẩn bị kỹ lưỡng khi trình bày kiến trúc, đặc biệt là luồng dữ liệu, cơ chế bảo mật và phương án xử lý sự cố.
-- Chủ động học hỏi, tiếp nhận phản hồi và vận dụng kiến thức vào các dự án thực tế.
+- Chatbot hỗ trợ giải đáp thắc mắc của người dùng.
+- Hỗ trợ người bán viết mô tả sản phẩm.
+- Tìm kiếm sản phẩm thông qua ngôn ngữ tự nhiên.
+
+Ngoài ra, những góp ý của các mentor về kiến trúc, bảo mật và chi phí cũng giúp em có thêm kinh nghiệm để áp dụng vào quá trình phát triển dự án hiện tại.
+
+## Trải nghiệm trong sự kiện
+
+Điều em cảm thấy thích nhất trong buổi chia sẻ là được tiếp cận với những công nghệ mới và lắng nghe phần trình bày dự án của các nhóm khác.
+
+Mỗi nhóm đều có cách lựa chọn công nghệ và thiết kế kiến trúc riêng. Qua đó, em có thể học hỏi thêm nhiều cách giải quyết vấn đề mà trước đây mình chưa nghĩ đến.
+
+Bên cạnh việc tiếp thu kiến thức, em còn có cơ hội giao lưu, trao đổi với các anh chị mentor và các bạn thực tập sinh. Những chia sẻ và góp ý của mọi người giúp em hiểu rõ hơn về các dịch vụ AWS cũng như cách vận dụng chúng vào thực tế.
+
+## Bài học rút ra
+
+- Cần tìm hiểu kỹ yêu cầu và luồng hoạt động của hệ thống trước khi bắt đầu triển khai.
+- Nên kiểm tra quyền truy cập và giới hạn của các dịch vụ AWS ngay từ đầu để tránh mất thời gian xử lý về sau.
+- Lựa chọn công nghệ phù hợp với nhu cầu của dự án, đồng thời cân nhắc đến chi phí vận hành.
+- Chủ động trao đổi với các mentor khi gặp những vấn đề chưa biết cách giải quyết.
+- Tích cực học hỏi và tiếp nhận góp ý từ các thành viên trong nhóm cũng như các nhóm thực tập khác.
+
+## Tổng kết
+
+Buổi chia sẻ về Amazon Bedrock là một hoạt động bổ ích trong quá trình thực tập của em tại AWS. Sự kiện giúp em mở rộng kiến thức về AI, điện toán đám mây và có thêm kinh nghiệm trong việc tìm hiểu kiến trúc hệ thống.
+
+Em mong muốn có thêm cơ hội tham gia những buổi chia sẻ tương tự để tiếp tục học hỏi và vận dụng các kiến thức đã tiếp thu vào những dự án trong tương lai.
+
 
 
 ### Một số hình ảnh khi tham gia sự kiện
