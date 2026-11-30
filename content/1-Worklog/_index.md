@@ -22,4 +22,3 @@ This 12-week worklog (from 15/09/2026 to 29/11/2026) documents the learning proc
 11. [Architecture Evaluation, Security Review, and AWS Cost Optimization](1.11-week11/) — 18/11/2026 – 23/11/2026
 12. [Student Market Project Development and FCAJ Program Summary](1.12-week12/) — 24/11/2026 – 29/11/2026
 
-Each weekly worklog includes objectives, completed tasks, acquired knowledge, practical configurations, achievements, challenges, and solutions. AWS resources are managed and cleaned up when no longer needed to minimize unnecessary costs. Authentication credentials and sensitive information are not disclosed in the worklog.

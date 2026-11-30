@@ -22,4 +22,3 @@ Nhật ký công việc trong 12 tuần (từ 15/09/2026 đến 29/11/2026) ghi 
 11. [Đánh giá kiến trúc, rà soát bảo mật và tối ưu chi phí AWS](1.11-week11/) — 18/11/2026 – 23/11/2026
 12. [Phát triển dự án Student Market và tổng kết chương trình FCAJ](1.12-week12/) — 24/11/2026 – 29/11/2026
 
-Nội dung mỗi tuần bao gồm mục tiêu, công việc thực hiện, kiến thức học tập, cấu hình thực hành, kết quả đạt được, khó khăn và cách giải quyết. Các tài nguyên AWS được quản lý và dọn dẹp khi không còn sử dụng nhằm hạn chế phát sinh chi phí. Thông tin xác thực và dữ liệu nhạy cảm không được công khai trong nhật ký công việc.
