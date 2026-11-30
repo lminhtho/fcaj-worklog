@@ -23,11 +23,11 @@ pre: " <b> 1.1. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |---|---|---|---|---|
-| Thứ Ba | Tìm hiểu Cloud Computing, On-premises, IaaS, PaaS và SaaS. | 15/09/2026 | 15/09/2026 | AWS Cloud Fundamentals |
-| Thứ Tư | Tìm hiểu CapEx, OpEx, Scalability, Elasticity và High Availability. | 16/09/2026 | 16/09/2026 | AWS Cloud Practitioner |
-| Thứ Năm | Tìm hiểu Region, Availability Zone và Edge Location. | 17/09/2026 | 17/09/2026 | AWS Global Infrastructure |
-| Thứ Sáu | Tìm hiểu Shared Responsibility Model và các nhóm dịch vụ AWS. | 18/09/2026 | 18/09/2026 | AWS Documentation |
-| Thứ Hai | Làm quen với AWS Console, AWS Free Tier, Credits và AWS Budgets. | 21/09/2026 | 21/09/2026 | AWS Billing and Cost Management |
+| Thứ Hai | Tìm hiểu Cloud Computing, On-premises, IaaS, PaaS và SaaS. | 14/09/2026 | 14/09/2026 | [Explore AWS Services](https://cloudjourney.awsfcaj.com/1-explore/) |
+| Thứ Ba | Tìm hiểu CapEx, OpEx, Scalability, Elasticity và High Availability. | 15/09/2026 | 15/09/2026 | https://000006.awsfcaj.com/ |
+| Thứ Tư | Tìm hiểu Region, Availability Zone và Edge Location. | 16/09/2026 | 16/09/2026 | [Amazon VPC](https://000003.awsfcaj.com/), [Amazon CloudFront](https://000094.awsfcaj.com/) |
+| Thứ Năm | Tìm hiểu Shared Responsibility Model và các nhóm dịch vụ AWS. | 17/09/2026 | 17/09/2026 | [Explore AWS Services](https://cloudjourney.awsfcaj.com/1-explore/)|
+| Thứ Sáu | Làm quen với AWS Management Console, AWS Free Tier, AWS Credits và AWS Budgets. | 18/09/2026 | 18/09/2026 | [Creating Your First AWS Account](https://000001.awsfcaj.com/), [Managing Costs with AWS Budgets](https://000007.awsfcaj.com/) |
 
 ## Nội dung học tập và thực hành
 

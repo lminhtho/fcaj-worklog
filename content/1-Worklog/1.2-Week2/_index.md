@@ -22,13 +22,13 @@ pre: " <b> 1.2. </b> "
 
 ## Tasks Completed During the Week
 
-| Day | Task | Start Date | Completion Date | Reference |
+| Day | Task | Start Date | Completion Date | Reference Materials |
 |---|---|---|---|---|
-| Tuesday | Learn about Root User, IAM User, IAM Group, IAM Role, and MFA. | 22/09/2026 | 22/09/2026 | AWS IAM Documentation |
-| Wednesday | Explore the JSON structure and components of IAM Policies. | 23/09/2026 | 23/09/2026 | AWS IAM Policy |
-| Thursday | Learn about Allow, Deny, Permissions Boundaries, and access control principles. | 24/09/2026 | 24/09/2026 | AWS IAM Documentation |
-| Friday | Learn about AWS STS, Temporary Credentials, AWS CLI, and Regions. | 25/09/2026 | 25/09/2026 | AWS CLI Documentation |
-| Saturday | Learn about Least Privilege, AWS Budgets, and Cost Explorer. | 26/09/2026 | 26/09/2026 | AWS Billing and Cost Management |
+| Monday | Learn about the Root User, IAM Users, IAM Groups, IAM Roles, and MFA. | 21/09/2026 | 21/09/2026 | [AWS IAM](https://000002.awsfcaj.com/) |
+| Tuesday | Learn about the JSON structure and components of IAM Policies. | 22/09/2026 | 22/09/2026 | [IAM Policies and Conditions](https://000044.awsfcaj.com/) |
+| Wednesday | Learn about Allow, Deny, Permissions Boundaries, and access control principles. | 23/09/2026 | 23/09/2026 | [IAM Permission Boundaries](https://000030.awsfcaj.com/), [IAM Policies and Conditions](https://000044.awsfcaj.com/) |
+| Thursday | Learn about AWS STS, Temporary Credentials, AWS CLI, and Regions. | 24/09/2026 | 24/09/2026 | [AWS IAM](https://000002.awsfcaj.com/), [AWS CLI](https://000011.awsfcaj.com/) |
+| Friday | Learn about the Principle of Least Privilege, AWS Budgets, and Cost Explorer. | 25/09/2026 | 25/09/2026 | [AWS IAM](https://000002.awsfcaj.com/), [AWS Budgets](https://000007.awsfcaj.com/), [Cost and Usage Management](https://000064.awsfcaj.com/) |
 
 ## Learning and Practical Activities
 
@@ -69,11 +69,3 @@ aws ec2 describe-regions
 | Limited familiarity with AWS CLI commands. | Refer to AWS documentation and explore basic command syntax. |
 | Concerns about granting excessive permissions. | Learn and apply the principle of least privilege. |
 
-## References
-
-- [AWS IAM Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
-- [IAM JSON Policy Elements](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_elements.html)
-- [Policy Evaluation Logic](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html)
-- [AWS CLI Documentation](https://docs.aws.amazon.com/cli/latest/userguide/)
-- [AWS Security Token Service](https://docs.aws.amazon.com/STS/latest/APIReference/welcome.html)
-- [AWS Budgets](https://aws.amazon.com/aws-cost-management/aws-budgets/)

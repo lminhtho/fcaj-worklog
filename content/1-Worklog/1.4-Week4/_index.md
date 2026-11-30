@@ -22,13 +22,13 @@ pre: " <b> 1.4. </b> "
 
 ## Tasks Completed During the Week
 
-| Day | Task | Start Date | Completion Date | Reference |
+| Day | Task | Start Date | Completion Date | Reference Materials |
 |---|---|---|---|---|
-| Monday | Learn about Amazon S3, Buckets, Objects, and Object Keys. | 05/10/2026 | 05/10/2026 | Amazon S3 Documentation |
-| Tuesday | Explore S3 Storage Classes and storage costs. | 06/10/2026 | 06/10/2026 | AWS S3 Storage Classes |
-| Wednesday | Learn about Bucket Policies, IAM Policies, Block Public Access, and Presigned URLs. | 07/10/2026 | 07/10/2026 | AWS S3 Security |
-| Thursday | Learn about Versioning, Delete Markers, SSE-S3, and SSE-KMS encryption. | 08/10/2026 | 08/10/2026 | Amazon S3 Documentation |
-| Friday | Explore Lifecycle, Replication, and storage cost optimization. | 09/10/2026 | 09/10/2026 | AWS S3 Lifecycle |
+| Monday | Learn about Amazon S3, Buckets, Objects, and Object Keys. | 05/10/2026 | 05/10/2026 | [Amazon S3](https://000057.awsfcaj.com/) |
+| Tuesday | Learn about S3 Storage Classes and storage costs. | 06/10/2026 | 06/10/2026 | [Amazon S3](https://000057.awsfcaj.com/), [Cost and Usage Management](https://000064.awsfcaj.com/) |
+| Wednesday | Learn about Bucket Policies, IAM Policies, Block Public Access, and Presigned URLs. | 07/10/2026 | 07/10/2026 | [S3 Security Best Practices](https://000069.awsfcaj.com/), [IAM Policies and Conditions](https://000044.awsfcaj.com/) |
+| Thursday | Learn about Versioning, Delete Markers, and SSE-S3 and SSE-KMS encryption. | 08/10/2026 | 08/10/2026 | [S3 Security Best Practices](https://000069.awsfcaj.com/), [AWS KMS](https://000033.awsfcaj.com/) |
+| Friday | Learn about Lifecycle Rules, Replication, and storage cost optimization. | 09/10/2026 | 09/10/2026 | [Amazon S3](https://000057.awsfcaj.com/), [Cost and Usage Management](https://000064.awsfcaj.com/) |
 
 ## Learning and Practical Activities
 
@@ -89,10 +89,3 @@ aws s3api get-bucket-versioning --bucket BUCKET_NAME
 | Limited understanding of Versioning and Delete Markers. | Explore scenarios involving data updates, deletion, and recovery. |
 | Concerns about unauthorized public access to data. | Learn about Block Public Access and the principle of least privilege. |
 
-## References
-
-- [Amazon S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
-- [S3 Storage Classes](https://aws.amazon.com/s3/storage-classes/)
-- [S3 Versioning](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Versioning.html)
-- [S3 Security Best Practices](https://docs.aws.amazon.com/AmazonS3/latest/userguide/security-best-practices.html)
-- [Amazon S3 Pricing](https://aws.amazon.com/s3/pricing/)

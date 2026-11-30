@@ -21,13 +21,13 @@ pre: " <b> 1.1. </b> "
 
 ## Tasks Completed During the Week
 
-| Day | Task | Start Date | Completion Date | Reference |
+| Day | Task | Start Date | Completion Date | Reference Materials |
 |---|---|---|---|---|
-| Tuesday | Learn about Cloud Computing, On-premises Infrastructure, IaaS, PaaS, and SaaS. | 15/09/2026 | 15/09/2026 | AWS Cloud Fundamentals |
-| Wednesday | Learn about CapEx, OpEx, Scalability, Elasticity, and High Availability. | 16/09/2026 | 16/09/2026 | AWS Cloud Practitioner |
-| Thursday | Learn about Regions, Availability Zones, and Edge Locations. | 17/09/2026 | 17/09/2026 | AWS Global Infrastructure |
-| Friday | Learn about the Shared Responsibility Model and AWS service categories. | 18/09/2026 | 18/09/2026 | AWS Documentation |
-| Monday | Become familiar with the AWS Console, AWS Free Tier, AWS Credits, and AWS Budgets. | 21/09/2026 | 21/09/2026 | AWS Billing and Cost Management |
+| Monday | Learn about Cloud Computing, On-premises, IaaS, PaaS, and SaaS. | 14/09/2026 | 14/09/2026 | [Explore AWS Services](https://cloudjourney.awsfcaj.com/1-explore/) |
+| Tuesday | Learn about CapEx, OpEx, Scalability, Elasticity, and High Availability. | 15/09/2026 | 15/09/2026 | [Cost and Usage Management](https://000064.awsfcaj.com/), [EC2 Auto Scaling](https://000006.awsfcaj.com/), [Building Highly Available Web Applications](https://000101.awsfcaj.com/) |
+| Wednesday | Learn about Regions, Availability Zones, and Edge Locations. | 16/09/2026 | 16/09/2026 | [Amazon VPC](https://000003.awsfcaj.com/), [Amazon CloudFront](https://000094.awsfcaj.com/) |
+| Thursday | Learn about the Shared Responsibility Model and AWS service categories. | 17/09/2026 | 17/09/2026 | [Explore AWS Services](https://cloudjourney.awsfcaj.com/1-explore/), [AWS IAM](https://000002.awsfcaj.com/) |
+| Friday | Become familiar with the AWS Management Console, AWS Free Tier, AWS Credits, and AWS Budgets. | 18/09/2026 | 18/09/2026 | [Creating Your First AWS Account](https://000001.awsfcaj.com/), [Managing Costs with AWS Budgets](https://000007.awsfcaj.com/) |
 
 ## Learning and Practical Activities
 
@@ -54,10 +54,3 @@ pre: " <b> 1.1. </b> "
 | Limited familiarity with the AWS Console interface. | Learn how to search for and navigate between AWS services. |
 | Concerns about additional costs during practical exercises. | Learn about AWS Free Tier, AWS Credits, and AWS Budgets. |
 
-## References
-
-- [AWS Cloud Practitioner](https://aws.amazon.com/training/learn-about/cloud-practitioner/)
-- [AWS Global Infrastructure](https://aws.amazon.com/about-aws/global-infrastructure/)
-- [AWS Shared Responsibility Model](https://aws.amazon.com/compliance/shared-responsibility-model/)
-- [AWS Free Tier](https://aws.amazon.com/free/)
-- [AWS Budgets](https://aws.amazon.com/aws-cost-management/aws-budgets/)

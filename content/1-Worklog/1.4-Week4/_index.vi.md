@@ -24,11 +24,11 @@ pre: " <b> 1.4. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |---|---|---|---|---|
-| Thứ Hai | Tìm hiểu Amazon S3, Bucket, Object và Object Key. | 05/10/2026 | 05/10/2026 | Amazon S3 Documentation |
-| Thứ Ba | Tìm hiểu các S3 Storage Class và chi phí lưu trữ. | 06/10/2026 | 06/10/2026 | AWS S3 Storage Classes |
-| Thứ Tư | Tìm hiểu Bucket Policy, IAM Policy, Block Public Access và Presigned URL. | 07/10/2026 | 07/10/2026 | AWS S3 Security |
-| Thứ Năm | Tìm hiểu Versioning, Delete Marker và mã hóa SSE-S3, SSE-KMS. | 08/10/2026 | 08/10/2026 | Amazon S3 Documentation |
-| Thứ Sáu | Tìm hiểu Lifecycle, Replication và cách tối ưu chi phí lưu trữ. | 09/10/2026 | 09/10/2026 | AWS S3 Lifecycle |
+| Thứ Hai | Tìm hiểu Amazon S3, Bucket, Object và Object Key. | 05/10/2026 | 05/10/2026 | [Amazon S3](https://000057.awsfcaj.com/) |
+| Thứ Ba | Tìm hiểu các S3 Storage Class và chi phí lưu trữ. | 06/10/2026 | 06/10/2026 | [Amazon S3](https://000057.awsfcaj.com/), [Cost and Usage Management](https://000064.awsfcaj.com/) |
+| Thứ Tư | Tìm hiểu Bucket Policy, IAM Policy, Block Public Access và Presigned URL. | 07/10/2026 | 07/10/2026 | [S3 Security Best Practices](https://000069.awsfcaj.com/), [IAM Policies and Conditions](https://000044.awsfcaj.com/) |
+| Thứ Năm | Tìm hiểu Versioning, Delete Marker và mã hóa SSE-S3, SSE-KMS. | 08/10/2026 | 08/10/2026 | [S3 Security Best Practices](https://000069.awsfcaj.com/), [AWS KMS](https://000033.awsfcaj.com/) |
+| Thứ Sáu | Tìm hiểu Lifecycle, Replication và cách tối ưu chi phí lưu trữ. | 09/10/2026 | 09/10/2026 | [Amazon S3](https://000057.awsfcaj.com/), [Cost and Usage Management](https://000064.awsfcaj.com/) |
 
 ## Nội dung học tập và thực hành
 
@@ -89,10 +89,3 @@ aws s3api get-bucket-versioning --bucket BUCKET_NAME
 | Chưa hiểu cách hoạt động của Versioning và Delete Marker. | Tìm hiểu các trường hợp cập nhật, xóa và khôi phục dữ liệu. |
 | Lo ngại dữ liệu bị truy cập công khai. | Tìm hiểu Block Public Access và nguyên tắc Least Privilege. |
 
-## Tài liệu tham khảo
-
-- [Amazon S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
-- [S3 Storage Classes](https://aws.amazon.com/s3/storage-classes/)
-- [S3 Versioning](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Versioning.html)
-- [S3 Security Best Practices](https://docs.aws.amazon.com/AmazonS3/latest/userguide/security-best-practices.html)
-- [Amazon S3 Pricing](https://aws.amazon.com/s3/pricing/)

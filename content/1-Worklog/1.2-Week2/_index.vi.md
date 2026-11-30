@@ -24,11 +24,11 @@ pre: " <b> 1.2. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |---|---|---|---|---|
-| Thứ Ba | Tìm hiểu Root User, IAM User, IAM Group, IAM Role và MFA. | 22/09/2026 | 22/09/2026 | AWS IAM Documentation |
-| Thứ Tư | Tìm hiểu cấu trúc JSON và các thành phần của IAM Policy. | 23/09/2026 | 23/09/2026 | AWS IAM Policy |
-| Thứ Năm | Tìm hiểu Allow, Deny, Permissions Boundary và nguyên tắc phân quyền. | 24/09/2026 | 24/09/2026 | AWS IAM Documentation |
-| Thứ Sáu | Tìm hiểu AWS STS, Temporary Credentials, AWS CLI và Region. | 25/09/2026 | 25/09/2026 | AWS CLI Documentation |
-| Thứ Bảy | Tìm hiểu Least Privilege, AWS Budgets và Cost Explorer. | 26/09/2026 | 26/09/2026 | AWS Billing and Cost Management |
+| Thứ Hai | Tìm hiểu Root User, IAM User, IAM Group, IAM Role và MFA. | 21/09/2026 | 21/09/2026 | [AWS IAM](https://000002.awsfcaj.com/) |
+| Thứ Ba | Tìm hiểu cấu trúc JSON và các thành phần của IAM Policy. | 22/09/2026 | 22/09/2026 | [IAM Policies and Conditions](https://000044.awsfcaj.com/) |
+| Thứ Tư | Tìm hiểu Allow, Deny, Permissions Boundary và nguyên tắc phân quyền. | 23/09/2026 | 23/09/2026 | [IAM Permission Boundaries](https://000030.awsfcaj.com/), [IAM Policies and Conditions](https://000044.awsfcaj.com/) |
+| Thứ Năm | Tìm hiểu AWS STS, Temporary Credentials, AWS CLI và Region. | 24/09/2026 | 24/09/2026 | [AWS IAM](https://000002.awsfcaj.com/), [AWS CLI](https://000011.awsfcaj.com/) |
+| Thứ Sáu | Tìm hiểu Least Privilege, AWS Budgets và Cost Explorer. | 25/09/2026 | 25/09/2026 | [AWS IAM](https://000002.awsfcaj.com/), [AWS Budgets](https://000007.awsfcaj.com/), [Cost and Usage Management](https://000064.awsfcaj.com/) |
 
 ## Nội dung học tập và thực hành
 
@@ -69,11 +69,3 @@ aws ec2 describe-regions
 | Chưa quen với các lệnh AWS CLI. | Tham khảo tài liệu hướng dẫn và tìm hiểu cú pháp lệnh cơ bản. |
 | Lo ngại cấp quyền quá mức cần thiết. | Tìm hiểu và áp dụng nguyên tắc Least Privilege. |
 
-## Tài liệu tham khảo
-
-- [AWS IAM Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
-- [IAM JSON Policy Elements](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_elements.html)
-- [Policy Evaluation Logic](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html)
-- [AWS CLI Documentation](https://docs.aws.amazon.com/cli/latest/userguide/)
-- [AWS Security Token Service](https://docs.aws.amazon.com/STS/latest/APIReference/welcome.html)
-- [AWS Budgets](https://aws.amazon.com/aws-cost-management/aws-budgets/)

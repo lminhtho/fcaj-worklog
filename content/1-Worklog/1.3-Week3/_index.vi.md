@@ -25,11 +25,11 @@ pre: " <b> 1.3. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |---|---|---|---|---|
-| Thứ Hai | Tìm hiểu Amazon EC2, AMI và Instance Type. | 28/09/2026 | 28/09/2026 | Amazon EC2 Documentation |
-| Thứ Ba | Tìm hiểu On-Demand, Spot Instances và Savings Plans. | 29/09/2026 | 29/09/2026 | AWS EC2 Pricing |
-| Thứ Tư | Tìm hiểu EBS Volume, Snapshot và Instance Store. | 30/09/2026 | 30/09/2026 | Amazon EBS Documentation |
-| Thứ Năm | Thực hành tạo EC2, Key Pair, Security Group và kết nối SSH. | 01/10/2026 | 01/10/2026 | AWS EC2 Getting Started |
-| Thứ Sáu | Cài đặt Nginx, kiểm tra Web Server và tìm hiểu vòng đời EC2. | 02/10/2026 | 02/10/2026 | AWS Documentation |
+| Thứ Hai | Tìm hiểu Amazon EC2, AMI và Instance Type. | 28/09/2026 | 28/09/2026 | [Amazon EC2](https://000004.awsfcaj.com/) |
+| Thứ Ba | Tìm hiểu On-Demand, Spot Instances và Savings Plans. | 29/09/2026 | 29/09/2026 | [Amazon EC2](https://000004.awsfcaj.com/), [Savings Plans and Reserved Instances](https://000042.awsfcaj.com/) |
+| Thứ Tư | Tìm hiểu EBS Volume, Snapshot và Instance Store. | 30/09/2026 | 30/09/2026 | [Amazon EC2](https://000004.awsfcaj.com/), [Amazon EBS Data Lifecycle Manager](https://000088.awsfcaj.com/) |
+| Thứ Năm | Thực hành tạo EC2, Key Pair, Security Group và kết nối SSH. | 01/10/2026 | 01/10/2026 | [Amazon EC2](https://000004.awsfcaj.com/), [Amazon VPC](https://000003.awsfcaj.com/) |
+| Thứ Sáu | Cài đặt Nginx, kiểm tra Web Server và tìm hiểu vòng đời EC2. | 02/10/2026 | 02/10/2026 | [Amazon EC2](https://000004.awsfcaj.com/) |
 
 ## Nội dung học tập và thực hành
 
@@ -108,11 +108,3 @@ Truy cập địa chỉ Public IPv4 của EC2 trên trình duyệt và kiểm tr
 | Chưa hiểu rõ cách truy cập Web Server từ Internet. | Kiểm tra Public IPv4, trạng thái Nginx và Inbound Rule port 80. |
 | Lo ngại phát sinh chi phí EC2. | Kiểm tra AWS Billing và dọn dẹp tài nguyên không còn sử dụng. |
 
-## Tài liệu tham khảo
-
-- [Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
-- [Amazon EC2 Getting Started](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html)
-- [Amazon EBS](https://docs.aws.amazon.com/ebs/latest/userguide/what-is-ebs.html)
-- [Amazon EC2 Pricing](https://aws.amazon.com/ec2/pricing/)
-- [AWS Systems Manager Session Manager](https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager.html)
-- [Nginx Documentation](https://nginx.org/en/docs/)

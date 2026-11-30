@@ -23,13 +23,13 @@ pre: " <b> 1.3. </b> "
 
 ## Tasks Completed During the Week
 
-| Day | Task | Start Date | Completion Date | Reference |
+| Day | Task | Start Date | Completion Date | Reference Materials |
 |---|---|---|---|---|
-| Monday | Learn about Amazon EC2, AMIs, and instance types. | 28/09/2026 | 28/09/2026 | Amazon EC2 Documentation |
-| Tuesday | Learn about On-Demand Instances, Spot Instances, and Savings Plans. | 29/09/2026 | 29/09/2026 | AWS EC2 Pricing |
-| Wednesday | Learn about EBS Volumes, Snapshots, and Instance Store. | 30/09/2026 | 30/09/2026 | Amazon EBS Documentation |
-| Thursday | Practice launching EC2, configuring Key Pairs and Security Groups, and connecting through SSH. | 01/10/2026 | 01/10/2026 | AWS EC2 Getting Started |
-| Friday | Install Nginx, test the web server, and learn about the EC2 instance lifecycle. | 02/10/2026 | 02/10/2026 | AWS Documentation |
+| Monday | Learn about Amazon EC2, Amazon Machine Images (AMIs), and Instance Types. | 28/09/2026 | 28/09/2026 | [Amazon EC2](https://000004.awsfcaj.com/) |
+| Tuesday | Learn about On-Demand Instances, Spot Instances, and Savings Plans. | 29/09/2026 | 29/09/2026 | [Amazon EC2](https://000004.awsfcaj.com/), [Savings Plans and Reserved Instances](https://000042.awsfcaj.com/) |
+| Wednesday | Learn about EBS Volumes, Snapshots, and Instance Store. | 30/09/2026 | 30/09/2026 | [Amazon EC2](https://000004.awsfcaj.com/), [Amazon EBS Data Lifecycle Manager](https://000088.awsfcaj.com/) |
+| Thursday | Practice launching an EC2 instance, configuring a Key Pair and Security Group, and connecting via SSH. | 01/10/2026 | 01/10/2026 | [Amazon EC2](https://000004.awsfcaj.com/), [Amazon VPC](https://000003.awsfcaj.com/) |
+| Friday | Install Nginx, verify the web server, and learn about the EC2 instance lifecycle. | 02/10/2026 | 02/10/2026 | [Amazon EC2](https://000004.awsfcaj.com/) |
 
 ## Learning and Practical Activities
 
@@ -108,11 +108,3 @@ Access the EC2 public IPv4 address through a web browser and verify the default 
 | Limited understanding of how to access the web server from the Internet. | Verify the public IPv4 address, Nginx service status, and Inbound Rule for port 80. |
 | Concerns about additional EC2 costs. | Review AWS Billing and clean up unused resources. |
 
-## References
-
-- [Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
-- [Amazon EC2 Getting Started](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html)
-- [Amazon EBS](https://docs.aws.amazon.com/ebs/latest/userguide/what-is-ebs.html)
-- [Amazon EC2 Pricing](https://aws.amazon.com/ec2/pricing/)
-- [AWS Systems Manager Session Manager](https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager.html)
-- [Nginx Documentation](https://nginx.org/en/docs/)
