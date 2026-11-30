@@ -133,5 +133,3 @@ In addition to improving my programming skills, I aim to deepen my understanding
 ![Event Photo 3](/images/event2/hinh3.jpg)
 
 ![Event Photo 4](/images/event2/hinh4.jpg)
-
-> Overall, the event not only provided valuable technical knowledge but also helped me improve my approach to application design, system modernization, and effective collaboration across teams.

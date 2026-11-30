@@ -125,4 +125,4 @@ Em mong muốn có thêm cơ hội tham gia những buổi chia sẻ tương t�
 ![Hình ảnh sự kiện 5](/images/event1/hinh5.jpg)
 
 ![Hình ảnh sự kiện 6](/images/event1/hinh6.jpg)
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+

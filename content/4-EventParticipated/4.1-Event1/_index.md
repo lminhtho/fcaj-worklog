@@ -124,5 +124,3 @@ I hope to have more opportunities to participate in similar sessions, continue l
 ![Event Photo 5](/images/event1/hinh5.jpg)
 
 ![Event Photo 6](/images/event1/hinh6.jpg)
-
-> Overall, the event not only provided valuable technical knowledge but also helped me improve my approach to application design, system modernization, and effective collaboration across teams.

@@ -126,4 +126,3 @@ Sau khi tham gia sự kiện, em nhận thức rõ hơn về những kiến th�
 
 ![Hình ảnh sự kiện 3](/images/event2/hinh4.jpg)
 
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
