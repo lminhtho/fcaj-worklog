@@ -1,3 +1,4 @@
+
 ---
 title: "Week 2 Worklog"
 date: 2026-09-22
@@ -6,59 +7,73 @@ chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-# Week 2 — AWS Account, IAM, STS, CLI, and Budgets
+# AWS Account, IAM, STS, CLI, and Budget
 
-**Timeline:** 22/09/2026 – 26/09/2026
+**Duration:** 22/09/2026 – 26/09/2026
 
-## Weekly objective
+## Week 2 Objectives
 
-Understand identities, authentication, authorization, and the basic tools used to interact with AWS.
+- Learn about AWS Identity and Access Management (IAM).
+- Understand the differences between Root User, IAM User, IAM Group, and IAM Role.
+- Learn about account security using MFA.
+- Understand the IAM Policy structure and the principle of least privilege.
+- Become familiar with AWS STS and AWS CLI.
+- Learn how to manage costs using AWS Budgets.
 
-## Learning plan
+## Tasks Completed During the Week
 
-| Session | Date | Topic |
-|---:|---|---|
-| 1 | Tue, 22/09/2026 | Root user, MFA, IAM users/groups/roles, and IAM Identity Center. |
-| 2 | Wed, 23/09/2026 | JSON policy structure: Version, Statement, Effect, Action, Resource, and Condition. |
-| 3 | Thu, 24/09/2026 | Allow, implicit deny, explicit deny; identity-based and resource-based policies, permissions boundaries, and SCPs. |
-| 4 | Fri, 25/09/2026 | Temporary credentials, STS AssumeRole, AWS CLI profiles, and Regions. |
-| 5 | Sat, 26/09/2026 | Least privilege; AWS Budgets, Cost Explorer, and the limits of budget alerts. |
+| Day | Task | Start Date | Completion Date | Reference |
+|---|---|---|---|---|
+| Tuesday | Learn about Root User, IAM User, IAM Group, IAM Role, and MFA. | 22/09/2026 | 22/09/2026 | AWS IAM Documentation |
+| Wednesday | Explore the JSON structure and components of IAM Policies. | 23/09/2026 | 23/09/2026 | AWS IAM Policy |
+| Thursday | Learn about Allow, Deny, Permissions Boundaries, and access control principles. | 24/09/2026 | 24/09/2026 | AWS IAM Documentation |
+| Friday | Learn about AWS STS, Temporary Credentials, AWS CLI, and Regions. | 25/09/2026 | 25/09/2026 | AWS CLI Documentation |
+| Saturday | Learn about Least Privilege, AWS Budgets, and Cost Explorer. | 26/09/2026 | 26/09/2026 | AWS Billing and Cost Management |
 
-## Setup to understand
+## Learning and Practical Activities
 
-Review how to protect the root user with MFA, prefer IAM Identity Center, install AWS CLI v2, configure an SSO profile, and create a budget. A budget is not a hard spending cap.
+- Learn how to manage users, user groups, and access permissions through IAM.
+- Become familiar with IAM Policy structures and how to grant permissions for individual services.
+- Learn how to protect AWS accounts using MFA.
+- Explore temporary security credentials through AWS STS.
+- Become familiar with AWS CLI and basic commands on PowerShell.
+- Learn how to review AWS Credits, Billing, and AWS Budgets.
+- Understand the principle of least privilege.
 
-## Basic commands to understand
+### AWS CLI Commands Explored
 
-The commands below are for recognizing syntax and purpose; they do not need to be run without a suitable environment and permissions.
-
-```bash
+```powershell
 aws --version
 aws configure list
-aws configure sso --profile learning
-aws sso login --profile learning
-aws sts get-caller-identity --profile learning
-aws ec2 describe-regions --profile learning
+aws sts get-caller-identity
+aws ec2 describe-regions
 ```
 
-## Learning outcomes
+## Achievements
 
-- Explained the main fields in an IAM policy.
-- Mapped the relationships among users, roles, and policies.
-- Prepared an account-security checklist.
-- Identified how the AWS CLI selects a profile, Region, and calling identity.
+- Understood the differences between Root User, IAM User, IAM Group, and IAM Role.
+- Understood the structure and operation of IAM Policies.
+- Understood the role of MFA in account security.
+- Gained an understanding of the principle of least privilege.
+- Understood the purpose of AWS STS and temporary security credentials.
+- Became familiar with basic AWS CLI command syntax.
+- Learned how to monitor and control AWS costs.
+- Developed foundational knowledge of security and access management in preparation for Amazon EC2 practical exercises.
 
-## Self-review questions
+## Challenges and Solutions
 
-- When should an IAM role be used?
-- How does an explicit deny affect an allow?
-- Why is `iam:PassRole` different from `iam:CreateRole`?
+| Challenge | Solution |
+|---|---|
+| Difficulty distinguishing between IAM Users and IAM Roles. | Refer to AWS documentation and explore practical use cases. |
+| Limited familiarity with the JSON structure of IAM Policies. | Learn the purpose of Effect, Action, Resource, and Condition. |
+| Limited familiarity with AWS CLI commands. | Refer to AWS documentation and explore basic command syntax. |
+| Concerns about granting excessive permissions. | Learn and apply the principle of least privilege. |
 
-## Learning resources
+## References
 
-- [IAM best practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
-- [Policy evaluation logic](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html)
-- [IAM JSON policy elements](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_elements.html)
-- [AWS CLI v2 installation](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
-- [Configure IAM Identity Center for the CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-sso.html)
-- [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html)
+- [AWS IAM Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
+- [IAM JSON Policy Elements](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_elements.html)
+- [Policy Evaluation Logic](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html)
+- [AWS CLI Documentation](https://docs.aws.amazon.com/cli/latest/userguide/)
+- [AWS Security Token Service](https://docs.aws.amazon.com/STS/latest/APIReference/welcome.html)
+- [AWS Budgets](https://aws.amazon.com/aws-cost-management/aws-budgets/)

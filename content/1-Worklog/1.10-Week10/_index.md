@@ -1,3 +1,4 @@
+
 ---
 title: "Week 10 Worklog"
 date: 2026-11-11
@@ -6,33 +7,59 @@ chapter: false
 pre: " <b> 1.10. </b> "
 ---
 
-# Week 10 — AWS IoT Core, MQTT, and Data Pipelines
+# AWS IoT Core, MQTT, and Data Pipeline
 
-**Timeline:** 11/11/2026 – 17/11/2026
+**Duration:** 11/11/2026 – 17/11/2026
 
-## Weekly objective
+## Week 10 Objectives
 
-Understand how telemetry moves from devices into AWS storage and processing services.
+- Learn about AWS IoT Core and the MQTT protocol.
+- Understand how data is collected and processed from IoT devices.
+- Explore the integration of IoT Core with S3, Lambda, and DynamoDB.
+- Become familiar with AWS Glue and Data Pipelines.
+- Learn about CI/CD and GitHub Actions.
+- Understand automated application build and deployment processes.
 
-## Learning plan
+## Tasks Completed During the Week
 
-| Session | Date | Topic |
-|---:|---|---|
-| 1 | Wed, 11/11/2026 | IoT concepts, MQTT, brokers, publish/subscribe, topics, and QoS. |
-| 2 | Thu, 12/11/2026 | AWS IoT Things, X.509 certificates, IoT policies, client IDs, and topic authorization. |
-| 3 | Fri, 13/11/2026 | IoT Rules, rule actions, IAM roles, and telemetry flows into S3 or Lambda. |
-| 4 | Mon, 16/11/2026 | Raw data in S3, object-key design, retries/idempotency, and the small-files problem. |
-| 5 | Tue, 17/11/2026 | Glue Data Catalog, crawlers, ETL, and how Glue differs from S3 storage. |
+| Day | Task | Start Date | Completion Date | Reference |
+|---|---|---|---|---|
+| Wednesday | Learn about AWS IoT Core, MQTT, Publish/Subscribe, Topics, and QoS. | 11/11/2026 | 11/11/2026 | AWS IoT Core |
+| Thursday | Learn about IoT Things, Certificates, IoT Policies, and device security. | 12/11/2026 | 12/11/2026 | AWS IoT Documentation |
+| Friday | Explore IoT Rules and integration with Lambda, S3, DynamoDB, and AWS Glue. | 13/11/2026 | 13/11/2026 | AWS IoT Rules and AWS Glue |
+| Monday | Learn about CI/CD, GitHub Actions, Workflows, Jobs, Steps, and Runners. | 16/11/2026 | 16/11/2026 | GitHub Actions |
+| Tuesday | Explore automated Docker image builds, application deployment, and GitHub Secrets. Review knowledge and complete the Worklog. | 17/11/2026 | 17/11/2026 | AWS CodePipeline |
 
-## Setup to understand
+## Learning and Practical Activities
 
-Review how to register a Thing, certificate, and policy and use the MQTT test client. A real certificate or device is not required.
+### 1. Understanding AWS IoT Core and MQTT
 
-## Reference model
+AWS IoT Core enables IoT devices to connect to AWS for data collection, transmission, and processing.
+
+| Concept | Function |
+|---|---|
+| MQTT | A lightweight messaging protocol designed for IoT devices. |
+| Broker | An intermediary that receives and distributes messages. |
+| Publish | Sends data to a specific topic. |
+| Subscribe | Registers to receive data from a topic. |
+| QoS | Defines the level of message delivery assurance. |
+| IoT Thing | Represents a device in AWS IoT Core. |
+| IoT Policy | Controls connection and messaging permissions. |
+| X.509 Certificate | Authenticates device identity. |
+
+### 2. IoT Data Model Design
+
+Explore a reference model for collecting data from a weather station.
+
+MQTT Topic:
 
 ```text
 weather/station-01/telemetry
+```
 
+JSON Payload:
+
+```json
 {
   "station_id": "station-01",
   "timestamp": "2026-11-12T07:00:00Z",
@@ -41,23 +68,141 @@ weather/station-01/telemetry
 }
 ```
 
-## Learning outcomes
+Reference data processing architecture:
 
-- Drew the flow `Device → IoT Core → Rule → S3`.
-- Drew the flow `Device → IoT Core → Rule → Lambda → DynamoDB`.
-- Explained the roles of IoT policies, IAM roles, and Glue crawlers.
-- Designed a topic and JSON payload for a weather station.
+```text
+IoT Device
+    |
+    v
+AWS IoT Core (MQTT)
+    |
+    v
+IoT Rule
+    |
+    +----> Amazon S3
+    |           |
+    |           v
+    |       AWS Glue
+    |
+    +----> AWS Lambda
+                |
+                v
+          Amazon DynamoDB
+```
 
-## Self-review questions
+### 3. Understanding AWS Glue and Data Pipelines
 
-- How is an IoT policy different from an IAM policy?
-- Why should publish/subscribe permissions be restricted by topic?
-- Does a Glue crawler store data or metadata?
+- Use Amazon S3 to store raw data.
+- Learn how AWS Glue Crawlers identify data structures.
+- Explore AWS Glue Data Catalog for metadata management.
+- Become familiar with the ETL (Extract, Transform, Load) process.
+- Learn how to handle duplicate data and optimize storage.
 
-## Learning resources
+### 4. Understanding CI/CD and GitHub Actions
+
+| Concept | Function |
+|---|---|
+| CI | Automates source code builds and testing. |
+| CD | Automates application delivery or deployment. |
+| GitHub Actions | A CI/CD automation tool integrated into GitHub. |
+| Workflow | An automated process defined in YAML. |
+| Job | A collection of execution steps. |
+| Step | An individual action or command within a job. |
+| Runner | An environment that executes jobs. |
+| GitHub Secrets | Securely stores encrypted sensitive information. |
+| AWS CodePipeline | An AWS service that automates application release processes. |
+
+Reference CI/CD pipeline for the E-commerce system:
+
+```text
+Developer Push Code
+        |
+        v
+GitHub Actions
+        |
+        v
+Build & Test
+        |
+        v
+Build Docker Image
+        |
+        v
+Docker Hub
+        |
+        v
+Deploy to Amazon EC2
+        |
+        v
+Amazon CloudWatch
+```
+
+### 5. Understanding GitHub Actions Workflow Structure
+
+Reference configuration file:
+
+`.github/workflows/ci.yml`
+
+```yaml
+name: Frontend CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build application
+        run: npm run build
+```
+
+Explore how to extend the workflow to build Docker images, push them to Docker Hub, and deploy applications to Amazon EC2.
+
+Docker Hub credentials and SSH private keys should be managed using GitHub Secrets instead of being stored directly in the source code.
+
+## Achievements
+
+- Gained an understanding of how AWS IoT Core and MQTT operate.
+- Designed a topic structure and JSON payload for IoT devices.
+- Understood the data processing flow from IoT Core to S3, Lambda, and DynamoDB.
+- Understood the role of AWS Glue in Data Pipelines.
+- Learned the fundamental concepts of CI/CD and GitHub Actions.
+- Understood the structure of YAML workflow files.
+- Gained an understanding of automated Docker container builds and deployment processes.
+- Learned how to protect sensitive information within CI/CD pipelines.
+
+## Challenges and Solutions
+
+| Challenge | Solution |
+|---|---|
+| Limited familiarity with the MQTT protocol. | Study the Publish/Subscribe model and topic organization. |
+| Difficulty distinguishing between IoT Policies and IAM Policies. | Refer to AWS documentation on device authentication and access permissions. |
+| Limited understanding of IoT data processing. | Explore the integration of IoT Rules with S3 and Lambda. |
+| Limited familiarity with GitHub Actions workflows. | Review YAML structures and sample workflows. |
+| Concerns about exposing credentials in CI/CD pipelines. | Learn about GitHub Secrets and the principle of least privilege. |
+
+## References
 
 - [AWS IoT Core Overview](https://docs.aws.amazon.com/iot/latest/developerguide/what-is-aws-iot.html)
-- [IoT Core Getting Started](https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html)
+- [AWS IoT Core Getting Started](https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html)
 - [AWS IoT Rules](https://docs.aws.amazon.com/iot/latest/developerguide/iot-rules.html)
 - [AWS Glue Overview](https://docs.aws.amazon.com/glue/latest/dg/what-is-glue.html)
-- [Glue Crawlers](https://docs.aws.amazon.com/glue/latest/dg/add-crawler.html)
+- [GitHub Actions Documentation](https://docs.github.com/en/actions)
+- [Deploying CI/CD with ECS Container](https://000017.awsfcaj.com/)
+- [CI/CD with GitHub Actions](https://000017.awsfcaj.com/4-cicd-github/)
+- [Deploy Applications to EC2 with AWS CodePipeline](https://000023.awsfcaj.com/)

@@ -1,3 +1,4 @@
+
 ---
 title: "Worklog Tuần 2"
 date: 2026-09-22
@@ -6,59 +7,73 @@ chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-# Tuần 2 — AWS Account, IAM, STS, CLI và Budget
+# AWS Account, IAM, STS, CLI và Budget
 
 **Thời gian:** 22/09/2026 – 26/09/2026
 
-## Mục tiêu tuần
+## Mục tiêu tuần 2
 
-Hiểu danh tính, xác thực, phân quyền và các công cụ cơ bản để thao tác với AWS.
+- Tìm hiểu AWS Identity and Access Management (IAM).
+- Phân biệt Root User, IAM User, IAM Group và IAM Role.
+- Tìm hiểu bảo mật tài khoản bằng MFA.
+- Hiểu cấu trúc IAM Policy và nguyên tắc Least Privilege.
+- Làm quen với AWS STS và AWS CLI.
+- Tìm hiểu cách quản lý chi phí bằng AWS Budgets.
 
-## Nội dung học tập
+## Các công việc thực hiện trong tuần
 
-| Buổi | Ngày | Nội dung |
-|---:|---|---|
-| 1 | Thứ Ba, 22/09/2026 | Root user, MFA, IAM user/group/role và IAM Identity Center. |
-| 2 | Thứ Tư, 23/09/2026 | Cấu trúc JSON policy: Version, Statement, Effect, Action, Resource và Condition. |
-| 3 | Thứ Năm, 24/09/2026 | Allow, implicit deny, explicit deny; identity-based policy, resource-based policy, permissions boundary và SCP. |
-| 4 | Thứ Sáu, 25/09/2026 | Temporary credentials, STS AssumeRole, AWS CLI profile và Region. |
-| 5 | Thứ Bảy, 26/09/2026 | Least privilege; AWS Budgets, Cost Explorer và giới hạn của cảnh báo ngân sách. |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+|---|---|---|---|---|
+| Thứ Ba | Tìm hiểu Root User, IAM User, IAM Group, IAM Role và MFA. | 22/09/2026 | 22/09/2026 | AWS IAM Documentation |
+| Thứ Tư | Tìm hiểu cấu trúc JSON và các thành phần của IAM Policy. | 23/09/2026 | 23/09/2026 | AWS IAM Policy |
+| Thứ Năm | Tìm hiểu Allow, Deny, Permissions Boundary và nguyên tắc phân quyền. | 24/09/2026 | 24/09/2026 | AWS IAM Documentation |
+| Thứ Sáu | Tìm hiểu AWS STS, Temporary Credentials, AWS CLI và Region. | 25/09/2026 | 25/09/2026 | AWS CLI Documentation |
+| Thứ Bảy | Tìm hiểu Least Privilege, AWS Budgets và Cost Explorer. | 26/09/2026 | 26/09/2026 | AWS Billing and Cost Management |
 
-## Setup cần biết
+## Nội dung học tập và thực hành
 
-Đọc các bước bảo vệ root bằng MFA, ưu tiên IAM Identity Center, cài AWS CLI v2, cấu hình SSO profile và tạo Budget. Budget không phải hard spending cap.
+- Tìm hiểu cách quản lý người dùng, nhóm người dùng và quyền truy cập thông qua IAM.
+- Làm quen với cấu trúc IAM Policy và cách cấp quyền cho từng dịch vụ.
+- Tìm hiểu cách bảo vệ tài khoản AWS bằng MFA.
+- Tìm hiểu thông tin xác thực tạm thời thông qua AWS STS.
+- Làm quen với AWS CLI và các lệnh cơ bản trên PowerShell.
+- Tìm hiểu cách kiểm tra AWS Credits, Billing và AWS Budgets.
+- Hiểu nguyên tắc cấp quyền tối thiểu (Least Privilege).
 
-## Lệnh cơ bản để đọc hiểu
+### Các lệnh AWS CLI tìm hiểu
 
-Các lệnh dưới đây dùng để nhận diện cú pháp và tác dụng; không cần chạy nếu chưa có môi trường hoặc quyền phù hợp.
-
-```bash
+```powershell
 aws --version
 aws configure list
-aws configure sso --profile learning
-aws sso login --profile learning
-aws sts get-caller-identity --profile learning
-aws ec2 describe-regions --profile learning
+aws sts get-caller-identity
+aws ec2 describe-regions
 ```
 
 ## Kết quả đạt được
 
-- Giải thích các trường chính trong IAM policy.
-- Vẽ quan hệ giữa user, role và policy.
-- Viết checklist bảo mật tài khoản.
-- Nhận diện cách AWS CLI xác định profile, Region và danh tính gọi API.
+- Phân biệt được Root User, IAM User, IAM Group và IAM Role.
+- Hiểu cấu trúc và cách hoạt động của IAM Policy.
+- Hiểu vai trò của MFA trong bảo mật tài khoản.
+- Nắm được nguyên tắc Least Privilege.
+- Hiểu mục đích sử dụng AWS STS và thông tin xác thực tạm thời.
+- Làm quen với cú pháp các lệnh AWS CLI cơ bản.
+- Hiểu cách theo dõi và kiểm soát chi phí trên AWS.
+- Chuẩn bị kiến thức về bảo mật và phân quyền trước khi thực hành Amazon EC2.
 
-## Câu hỏi tự kiểm tra
+## Khó khăn và cách giải quyết
 
-- Khi nào nên dùng IAM role?
-- Explicit deny ảnh hưởng Allow như thế nào?
-- Vì sao `iam:PassRole` khác `iam:CreateRole`?
+| Khó khăn | Cách giải quyết |
+|---|---|
+| Chưa phân biệt rõ IAM User và IAM Role. | Tham khảo tài liệu AWS và các trường hợp sử dụng thực tế. |
+| Chưa quen với cấu trúc JSON của IAM Policy. | Tìm hiểu ý nghĩa của Effect, Action, Resource và Condition. |
+| Chưa quen với các lệnh AWS CLI. | Tham khảo tài liệu hướng dẫn và tìm hiểu cú pháp lệnh cơ bản. |
+| Lo ngại cấp quyền quá mức cần thiết. | Tìm hiểu và áp dụng nguyên tắc Least Privilege. |
 
-## Nguồn học
+## Tài liệu tham khảo
 
-- [IAM best practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
-- [Policy evaluation logic](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html)
-- [IAM JSON policy elements](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_elements.html)
-- [AWS CLI v2 installation](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
-- [Configure IAM Identity Center for the CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-sso.html)
-- [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html)
+- [AWS IAM Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
+- [IAM JSON Policy Elements](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_elements.html)
+- [Policy Evaluation Logic](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html)
+- [AWS CLI Documentation](https://docs.aws.amazon.com/cli/latest/userguide/)
+- [AWS Security Token Service](https://docs.aws.amazon.com/STS/latest/APIReference/welcome.html)
+- [AWS Budgets](https://aws.amazon.com/aws-cost-management/aws-budgets/)

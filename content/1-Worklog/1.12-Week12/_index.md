@@ -1,3 +1,4 @@
+
 ---
 title: "Week 12 Worklog"
 date: 2026-11-24
@@ -6,98 +7,278 @@ chapter: false
 pre: " <b> 1.12. </b> "
 ---
 
-# Week 12 — Capstone: Student Market
+# Capstone: Student Market
 
-**Timeline:** 24/11/2026 – 29/11/2026
+**Duration:** 24/11/2026 – 29/11/2026
 
-## Weekly objective
+## Week 12 Objectives
 
-Consolidate the course by analyzing, explaining, and reviewing the AWS architecture of **Student Market** — a second-hand marketplace for students (textbooks, study materials, used items) with a Next.js frontend and an ASP.NET Core (.NET 8) REST API.
+- Consolidate AWS knowledge acquired throughout the FCAJ program.
+- Explore the architecture and source code of the Student Market project.
+- Set up the local development environment for both Backend and Frontend.
+- Develop and test features of the team project.
+- Learn about CloudFront, Route 53, and AWS Certificate Manager.
+- Summarize the system architecture and finalize project documentation and Worklog.
+- Review AWS cost management and optimization strategies.
 
-## Learning plan
+## Tasks Completed During the Week
 
-| Session | Date | Topic |
-|---:|---|---|
-| 1 | Tue, 24/11/2026 | Define functional and non-functional requirements; map each component to where it runs (AWS, Vercel, Supabase) and why. |
-| 2 | Wed, 25/11/2026 | API flow: Client → CloudFront (AWS WAF) → API Gateway HTTP API → Lambda (.NET 8) → PostgreSQL; secrets from SSM Parameter Store (SecureString/KMS). |
-| 3 | Thu, 26/11/2026 | Media pipeline: presigned upload to private S3 `raw/` → S3 event → ImageProcessor Lambda (WebP) → `processed/` → CloudFront with OAC; failures to SQS. |
-| 4 | Fri, 27/11/2026 | Security and operations: least-privilege IAM roles, WAF rules, CloudWatch alarms → SNS, CloudTrail, IAM Access Analyzer; optional realtime chat on ECS Fargate + ALB with images built by CodeBuild into ECR. |
-| 5 | Sun, 29/11/2026 | IaC with AWS SAM/CloudFormation (4 stacks), cost review with Budgets/Cost Explorer, cleanup plan; complete diagrams, ADRs, and review questions. |
+| Day | Task | Start Date | Completion Date | Reference |
+|---|---|---|---|---|
+| Tuesday | Clone the Backend and Frontend repositories, configure PostgreSQL, and run the project on localhost. | 24/11/2026 | 24/11/2026 | GitHub Project Repository |
+| Wednesday | Explore the project structure, REST APIs, Serverless architecture, and data processing flow. | 25/11/2026 | 25/11/2026 | AWS Architecture Center |
+| Thursday | Learn about CloudFront, Route 53, ACM, and image processing using S3 and Lambda. | 26/11/2026 | 26/11/2026 | AWS Documentation |
+| Friday | Develop the shopping cart feature, test the user interface, and push source code updates to GitHub. | 27/11/2026 | 27/11/2026 | Student Market Repository |
+| Sunday | Summarize the project architecture, review AWS knowledge, and finalize the Worklog. | 29/11/2026 | 29/11/2026 | AWS Well-Architected Framework |
 
-## AWS services used by Student Market
+## Learning and Practical Activities
 
-| Group | Service | Role in Student Market |
-|---|---|---|
-| Compute | AWS Lambda | API Lambda runs the whole ASP.NET Core backend (auth/JWT, listings, categories, REST chat, presigned upload links); ImageProcessor Lambda creates `large.webp` (1600px) and `thumbnail.webp` (480px). |
-| API | Amazon API Gateway (HTTP API) | Public HTTPS entry for the API, with CORS for the frontend origin. |
-| Storage | Amazon S3 | Private, versioned, encrypted media bucket: `raw/` for original uploads, `processed/` for WebP images. |
-| Delivery | Amazon CloudFront | CDN for `processed/` images through Origin Access Control; also routes `/api/*` to API Gateway with an `X-Origin-Verify` header. |
-| Security | AWS WAF | Web ACL on CloudFront: per-IP `/api` rate limit, IP reputation, common rule set, known bad inputs. |
-| Security | AWS Systems Manager Parameter Store + AWS KMS | SecureString secrets (DB connection string, JWT key, SMTP password, origin-verify secret) loaded at cold start. |
-| Security | AWS IAM, IAM Access Analyzer | One least-privilege role per Lambda, a deployer user/policy, and an account analyzer for external access. |
-| Messaging | Amazon SQS, Amazon SNS | SQS failure queue for image processing; SNS topic sending alarm emails. |
-| Observability | Amazon CloudWatch | Structured logs with retention and alarms for errors, throttles, duration, and queue depth. |
-| Audit | AWS CloudTrail | Management events in all Regions, logged to a dedicated S3 bucket. |
-| Realtime (optional) | Amazon ECS (Fargate), Elastic Load Balancing (ALB) | One ARM64 task serving the SignalR hub `/hubs/chat`; the ALB only accepts traffic from CloudFront. Enabled only for demos (~$1.3/day). |
-| Build (optional) | AWS CodeBuild, Amazon ECR | Build the `linux/arm64` API image on AWS and store it in ECR. |
-| IaC | AWS CloudFormation, AWS SAM | Stacks `media-pipeline`, `api`, `edge-waf` (us-east-1), `realtime` + `build`. |
-| Cost | AWS Budgets, Cost Explorer | Track spending against the $170 credit. |
+### 1. Introduction to the Student Market Project
 
-Status: Student Market is deployed to production — the API, media pipeline, and WAF run on AWS, and the frontend is live on Vercel. The realtime stack is enabled only for demos.
+Student Market (Student Flea Market) is a platform that enables students to buy, sell, and exchange second-hand products such as textbooks, learning materials, electronic devices, and personal belongings.
 
-Outside AWS: the frontend is hosted on **Vercel** (Hobby) and PostgreSQL runs on **Supabase** (Free, Singapore, through the transaction pooler). Because of that, the project does **not** use RDS, VPC/NAT Gateway, EC2, Cognito, or Amplify.
+Main features:
 
-## Setup to understand
+- User registration and authentication.
+- Product listing and management.
+- Product search and categorization.
+- Shopping cart and transaction requests.
+- Product exchange between students.
+- Messaging between buyers and sellers.
+- User reviews and reporting.
 
-Read the project's SAM templates and the deployment order: database → media pipeline → API → WAF (us-east-1) → frontend → update CORS with the real domain. Main Region is `ap-southeast-1`. Use `sam validate --lint` and LocalStack to check things locally before touching a real account.
+### 2. Technologies Used in the Project
 
-## Reference model
+| Component | Technology |
+|---|---|
+| Frontend | Next.js, TypeScript |
+| Backend | ASP.NET Core (.NET 8) |
+| Database | PostgreSQL |
+| Frontend Hosting | Vercel |
+| Database Hosting | Supabase |
+| Cloud Infrastructure | Amazon Web Services |
+| Infrastructure as Code | AWS SAM, CloudFormation |
+| Version Control | Git, GitHub |
+| Project Management | Jira |
 
-```text
-               Users (browser)
-                     |
-                     | HTTPS
-        +------------+--------------+
-        v                           v
- Vercel (Next.js)        Amazon CloudFront  <--  AWS WAF
-                            |            |
-                  /api/*    |            |  processed/* (OAC)
-                            v            v
-                 API Gateway HTTP API   S3 media bucket (private)
-                            |             raw/        processed/
-                            v              |              ^
-                Lambda API (.NET 8)        | ObjectCreated| write WebP
-                 |    |      |             v              |
-   SSM Parameter |    |      |       Lambda ImageProcessor+
-   Store (KMS) <-+    |      |             |
-                      |      |             +--> SQS (failures)
-       presigned URL -+      v
-                       Supabase PostgreSQL (pooler :6543)
+### 3. Development Environment Setup
 
- CloudWatch logs/alarms --> SNS (email)   CloudTrail + IAM Access Analyzer
- Optional: CloudFront /hubs/* --> ALB --> ECS Fargate (SignalR), image from CodeBuild -> ECR
+Clone the project repositories from GitHub:
+
+```powershell
+git clone https://github.com/AWS-Final-Project-Season-4/student-flea-market-be.git
+
+git clone https://github.com/AWS-Final-Project-Season-4/student-flea-market-fe.git
 ```
 
-## Learning outcomes
+Start the Backend:
 
-- Completed the Student Market architecture diagram and data-flow explanation (API flow and image upload flow).
-- Prepared a table describing every AWS service and why it was selected over alternatives (Lambda vs. EC2/Fargate, Supabase vs. RDS, Vercel vs. Amplify).
-- Analyzed risks: leaked secrets, public bucket exposure, API abuse, image-processing failures, Supabase pausing after 7 idle days, and cost of the realtime stack.
-- Wrote a final reflection and next-learning plan.
+```powershell
+cd student-flea-market-be
+dotnet restore
+dotnet build
+dotnet run --project .\StudentFleaMarket.API\StudentFleaMarket.API.csproj
+```
 
-## Self-review questions
+Start the Frontend:
 
-- Why does the browser upload directly to S3 with a presigned URL instead of sending the image through the API?
-- How do OAC and the bucket policy ensure only `processed/*` is publicly readable through CloudFront?
-- Why must the Lambda API use the Supabase pooler (port 6543) instead of a direct connection?
-- Why are secrets stored in SSM Parameter Store instead of CloudFormation parameters or `appsettings`?
-- If ImageProcessor fails, how does the system observe it (CloudWatch alarm, SQS queue, SNS email) and recover?
+```powershell
+cd student-flea-market-fe
+npm.cmd install
+npm.cmd run dev
+```
 
-## Learning resources
+Development environment results:
 
+| Component | Address |
+|---|---|
+| Frontend | http://localhost:3000 |
+| Backend API | http://localhost:5033 |
+| PostgreSQL | localhost:5432 |
+
+### 4. Project Feature Development
+
+During the team project, the following tasks were carried out:
+
+- Explored the Frontend and Backend source code structure.
+- Developed the shopping cart feature.
+- Added an Add to Cart button to product cards.
+- Used Zustand for shopping cart state management.
+- Explored transaction address input solutions and Google Maps integration.
+- Tested the user interface and resolved development issues.
+- Managed source code on a personal branch and pushed updates to GitHub.
+
+### 5. AWS Architecture of Student Market
+
+The project uses a Serverless architecture to reduce server management overhead and optimize operational costs.
+
+| AWS Service | Role in the Project |
+|---|---|
+| AWS Lambda | Processes Backend API requests and product images. |
+| Amazon API Gateway | Receives and forwards HTTP requests to Lambda. |
+| Amazon S3 | Stores original and processed images. |
+| Amazon CloudFront | Delivers images and forwards API requests. |
+| AWS WAF | Protects the system against malicious requests. |
+| AWS IAM | Manages access permissions for AWS resources. |
+| AWS KMS | Supports encryption of data and sensitive information. |
+| AWS Systems Manager Parameter Store | Manages connection strings, JWT keys, and secrets. |
+| Amazon SQS | Stores failed image processing events. |
+| Amazon SNS | Sends email alert notifications. |
+| Amazon CloudWatch | Monitors metrics, logs, and alarms. |
+| AWS CloudTrail | Tracks and audits API activities. |
+| AWS SAM / CloudFormation | Manages and deploys infrastructure as code. |
+| AWS Budgets / Cost Explorer | Monitors and manages AWS costs. |
+
+Amazon ECS Fargate, ALB, CodeBuild, and ECR are optional services supporting real-time chat and application build processes.
+
+### 6. System Architecture Diagram
+
+```text
+User (Browser)
+      |
+      +----> Vercel (Next.js Frontend)
+      |
+      v
+Amazon CloudFront
+      |
+    AWS WAF
+      |
+      +---- /api/* ----> Amazon API Gateway
+      |                         |
+      |                         v
+      |                  AWS Lambda (.NET 8)
+      |                         |
+      |                         v
+      |                  Supabase PostgreSQL
+      |
+      +---- /processed/* ----> Amazon S3 (OAC)
+
+Image Processing Pipeline:
+
+User
+  |
+  v
+Presigned URL
+  |
+  v
+Amazon S3 (raw/)
+  |
+  v
+Lambda ImageProcessor
+  |
+  +----> Amazon S3 (processed/)
+  |
+  +----> Amazon SQS (Failed Events)
+
+Monitoring:
+CloudWatch Alarm --> SNS --> Email
+```
+
+The primary AWS Region of the project is ap-southeast-1 (Singapore).
+
+The Frontend is hosted on Vercel, while PostgreSQL is hosted on Supabase. The primary architecture does not use EC2, RDS, or NAT Gateway to reduce operational costs.
+
+### 7. Understanding CloudFront, Route 53, and ACM
+
+| Service | Function |
+|---|---|
+| Amazon CloudFront | A CDN that delivers content, reduces latency, and supports HTTPS. |
+| Amazon Route 53 | A DNS service that supports domain management and traffic routing. |
+| AWS Certificate Manager | Manages TLS/SSL certificates for HTTPS connections. |
+| Origin Access Control | Allows CloudFront to access private S3 buckets based on granted permissions. |
+| AWS WAF | Filters malicious requests and limits API request rates. |
+
+CloudFront configuration in the Student Market architecture:
+
+| Path Pattern | Origin | Function |
+|---|---|---|
+| /api/* | Amazon API Gateway | Forwards REST API requests. |
+| /processed/* | Amazon S3 | Delivers processed images. |
+| /hubs/* | Application Load Balancer | Supports real-time chat when enabled. |
+
+Explored how Route 53 and ACM can be used to configure custom domains and HTTPS in the future.
+
+### 8. Product Image Processing Pipeline
+
+- The Backend generates a presigned URL for users to upload images.
+- Original images are uploaded directly to Amazon S3 under the raw/ prefix.
+- An S3 event triggers the Lambda ImageProcessor function.
+- Lambda converts images into WebP format.
+- Processed images are stored under the processed/ prefix.
+- CloudFront delivers images to users through Origin Access Control (OAC).
+- Failed processing events are sent to Amazon SQS for monitoring and reprocessing.
+
+This workflow reduces the workload on the Backend API and optimizes image file sizes.
+
+### 9. Security and Cost Optimization
+
+- Apply the principle of least privilege to IAM roles.
+- Avoid storing passwords and secrets directly in source code.
+- Use SSM Parameter Store and KMS to protect sensitive information.
+- Keep Amazon S3 buckets private.
+- Use AWS WAF to protect APIs.
+- Monitor errors through CloudWatch and SNS.
+- Use AWS Budgets and Cost Explorer to monitor expenses.
+- Enable real-time chat resources only when necessary.
+- Review and clean up unused practice resources.
+
+### 10. Summary of Knowledge Acquired Over 12 Weeks
+
+| Topic | Knowledge and Skills Acquired |
+|---|---|
+| Cloud Fundamentals | Understanding Cloud Computing, Regions, Availability Zones, and AWS Global Infrastructure. |
+| IAM and Security | Understanding IAM users, roles, policies, MFA, and the principle of least privilege. |
+| Compute | Practiced launching EC2 instances, connecting through SSH, and deploying Nginx. |
+| Storage | Learned about Amazon S3, storage classes, versioning, and lifecycle rules. |
+| Networking | Practiced configuring VPCs, public/private subnets, route tables, and security groups. |
+| Database | Practiced creating RDS MySQL databases and connecting to them from EC2. |
+| Serverless | Learned about AWS Lambda, API Gateway, and DynamoDB. |
+| Infrastructure as Code | Learned about AWS CloudFormation and AWS SAM. |
+| Monitoring | Practiced monitoring CloudWatch metrics, creating an SNS topic, and using AWS CLI. |
+| DevOps | Learned about Docker, GitHub Actions, and CI/CD pipelines. |
+| Data Pipeline | Learned about AWS IoT Core, MQTT, and AWS Glue. |
+| Cost Optimization | Reviewed AWS Billing, AWS Credits, and resource cleanup. |
+| Capstone Project | Applied acquired knowledge to the Student Market project. |
+
+## Achievements
+
+- Successfully set up and ran the Student Market Backend and Frontend on localhost.
+- Configured and connected PostgreSQL for project development.
+- Contributed to the development of the shopping cart feature and pushed source code updates to GitHub.
+- Gained an understanding of the Student Market Serverless architecture.
+- Understood API request flows and product image processing on AWS.
+- Understood the roles of CloudFront, Route 53, ACM, and AWS WAF.
+- Consolidated the knowledge and skills acquired throughout the 12-week program.
+- Finalized the Worklog content and prepared project summary documentation.
+
+## Challenges and Solutions
+
+| Challenge | Solution |
+|---|---|
+| The Backend encountered PostgreSQL connection errors. | Checked the database service, connection string, and authentication credentials. |
+| PowerShell prevented npm scripts from running. | Used npm.cmd to start the Frontend application. |
+| Encountered errors during shopping cart feature development. | Reviewed TypeScript interfaces, component props, and state management. |
+| Limited understanding of the project's Serverless architecture. | Analyzed the role of each AWS service and the system's data flow. |
+| Concerns about unexpected AWS costs. | Reviewed AWS Billing, AWS Credits, and managed unused resources. |
+
+## References
+
+- [Student Market Backend](https://github.com/AWS-Final-Project-Season-4/student-flea-market-be)
+- [Student Market Frontend](https://github.com/AWS-Final-Project-Season-4/student-flea-market-fe)
+- [Content Delivery with Amazon CloudFront](https://000094.awsfcaj.com/)
+- [Hybrid DNS Management with Amazon Route 53](https://000010.awsfcaj.com/)
+- [Custom Domains and SSL for Serverless Applications](https://000082.awsfcaj.com/)
+- [Cost and Usage Management](https://000064.awsfcaj.com/)
 - [AWS SAM Developer Guide](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/)
-- [Uploading objects with presigned URLs](https://docs.aws.amazon.com/AmazonS3/latest/userguide/PresignedUrlUploadObject.html)
-- [Restricting access to an Amazon S3 origin (OAC)](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-restricting-access-to-s3.html)
+- [Amazon S3 Presigned URL](https://docs.aws.amazon.com/AmazonS3/latest/userguide/PresignedUrlUploadObject.html)
+- [Amazon CloudFront OAC](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-restricting-access-to-s3.html)
 - [AWS WAF Developer Guide](https://docs.aws.amazon.com/waf/latest/developerguide/)
-- [AWS Systems Manager Parameter Store](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html)
 - [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/)
+
+## Plans After the Program
+
+- Continue improving the features of the Student Market project.
+- Finalize the project Workshop, Proposal, and deployment documentation.
+- Improve Backend and Frontend development skills.
+- Further explore AWS Serverless, DevOps, and Cloud Security.
+- Prepare for the AWS Certified Cloud Practitioner and AWS Certified Solutions Architect – Associate certifications.
