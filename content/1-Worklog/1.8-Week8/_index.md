@@ -22,14 +22,13 @@ pre: " <b> 1.8. </b> "
 
 ## Tasks Completed During the Week
 
-| Day | Task | Start Date | Completion Date | Reference |
+| Day | Task | Start Date | Completion Date | Reference Materials |
 |---|---|---|---|---|
-| Thursday | Learn about Infrastructure as Code and AWS CloudFormation. | 29/10/2026 | 29/10/2026 | AWS CloudFormation |
-| Friday | Explore YAML template structure, Resources, Parameters, and Outputs. | 30/10/2026 | 30/10/2026 | CloudFormation Documentation |
-| Monday | Learn about Stacks, Change Sets, Rollback, and AWS SAM. | 02/11/2026 | 02/11/2026 | AWS SAM Documentation |
-| Tuesday | Learn about React, Vite, Axios, and Frontend integration with Backend APIs. | 03/11/2026 | 03/11/2026 | Frontend Development for Serverless APIs |
-| Wednesday | Explore CORS, S3 Static Hosting, resource management, and cleanup. | 04/11/2026 | 04/11/2026 | Amazon S3 Documentation |
-
+| Monday | Learn about Infrastructure as Code and AWS CloudFormation. | 02/11/2026 | 02/11/2026 | [AWS CloudFormation](https://000037.awsfcaj.com/), [Infrastructure as Code](https://000102.awsfcaj.com/) |
+| Tuesday | Learn about YAML template structures, Resources, Parameters, and Outputs. | 03/11/2026 | 03/11/2026 | [AWS CloudFormation](https://000037.awsfcaj.com/) |
+| Wednesday | Learn about Stacks, Change Sets, Rollbacks, and AWS SAM. | 04/11/2026 | 04/11/2026 | [AWS CloudFormation](https://000037.awsfcaj.com/), [Deployment Automation with AWS SAM](https://000080.awsfcaj.com/) |
+| Thursday | Learn about React, Vite, Axios, and connecting the frontend to backend APIs. | 05/11/2026 | 05/11/2026 | [Frontend Development for Serverless APIs](https://000079.awsfcaj.com/), [Frontend Integration with API Gateway](https://000135.awsfcaj.com/) |
+| Friday | Learn about CORS, S3 Static Website Hosting, resource management, and resource cleanup. | 06/11/2026 | 06/11/2026 | [Static Website Hosting with Amazon S3](https://000057.awsfcaj.com/), [AWS CloudFormation](https://000037.awsfcaj.com/) |
 ## Learning and Practical Activities
 
 ### 1. Understanding Infrastructure as Code
@@ -150,13 +149,3 @@ CloudFormation and AWS SAM support resource management within the Serverless arc
 | Limited understanding of the CORS mechanism. | Review CORS configuration in API Gateway. |
 | Concerns about resources remaining after stack deletion. | Learn about DeletionPolicy and review the AWS Console after resource cleanup. |
 
-## References
-
-- [AWS CloudFormation Getting Started](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/GettingStarted.html)
-- [CloudFormation Template Anatomy](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/template-anatomy.html)
-- [AWS SAM Getting Started](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-getting-started.html)
-- [Frontend Development for Serverless APIs](https://000079.awsfcaj.com/)
-- [Frontend Integration with API Gateway](https://000135.awsfcaj.com/)
-- [Static Website Hosting with Amazon S3](https://000057.awsfcaj.com/)
-- [React Documentation](https://react.dev/)
-- [Vite Documentation](https://vite.dev/)

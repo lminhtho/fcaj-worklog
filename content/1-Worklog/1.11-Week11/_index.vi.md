@@ -24,11 +24,11 @@ pre: " <b> 1.11. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |---|---|---|---|---|
-| Thứ Tư | Tìm hiểu sáu trụ cột của AWS Well-Architected Framework. | 18/11/2026 | 18/11/2026 | AWS Well-Architected Framework |
-| Thứ Năm | Ôn tập IAM, MFA, Least Privilege và bảo mật tài khoản AWS. | 19/11/2026 | 19/11/2026 | AWS Security Documentation |
-| Thứ Sáu | Đánh giá Security Groups, VPC, EC2, RDS và tìm hiểu bảo mật S3. | 20/11/2026 | 20/11/2026 | AWS Security Best Practices |
-| Thứ Bảy | Tìm hiểu Cost Explorer, Pricing Calculator và các phương pháp tối ưu chi phí. | 21/11/2026 | 21/11/2026 | Cost and Usage Management |
-| Thứ Hai | Tổng hợp kiến trúc hệ thống, tìm hiểu cách viết tài liệu dự án và hoàn thiện Worklog. | 23/11/2026 | 23/11/2026 | AWS Architecture Center |
+| Thứ Hai | Tìm hiểu sáu trụ cột của AWS Well-Architected Framework. | 23/11/2026 | 23/11/2026 | [Optimizing the system on AWS](https://cloudjourney.awsfcaj.com/3-optimize/) |
+| Thứ Ba | Ôn tập IAM, MFA, Least Privilege và bảo mật tài khoản AWS. | 24/11/2026 | 24/11/2026 | [AWS IAM](https://000002.awsfcaj.com/), [IAM Policies and Conditions](https://000044.awsfcaj.com/) |
+| Thứ Tư | Đánh giá Security Groups, VPC, EC2, RDS và tìm hiểu bảo mật S3. | 25/11/2026 | 25/11/2026 | [Amazon VPC](https://000003.awsfcaj.com/), [Amazon EC2](https://000004.awsfcaj.com/), [Amazon RDS](https://000005.awsfcaj.com/), [S3 Security Best Practices](https://000069.awsfcaj.com/) |
+| Thứ Năm | Tìm hiểu Cost Explorer, Pricing Calculator và các phương pháp tối ưu chi phí. | 26/11/2026 | 26/11/2026 | [Cost and Usage Management](https://000064.awsfcaj.com/), [Cost Visualization and Analytics](https://000034.awsfcaj.com/) |
+| Thứ Sáu | Tổng hợp kiến trúc hệ thống, tìm hiểu cách viết tài liệu dự án và hoàn thiện Worklog. | 27/11/2026 | 27/11/2026 | [Optimizing the system on AWS](https://cloudjourney.awsfcaj.com/3-optimize/), [Application Modernization on AWS](https://cloudjourney.awsfcaj.com/4-mordenize/) |
 
 ## Nội dung học tập và thực hành
 
@@ -150,14 +150,3 @@ Tìm hiểu cách cải thiện kiến trúc thông qua:
 | NAT Gateway có thể phát sinh chi phí khi không sử dụng. | Xóa NAT Gateway sau khi hoàn thành bài thực hành. |
 | Chưa biết cách đánh giá mức độ bảo mật của hệ thống. | Ôn tập IAM, MFA, Security Groups và AWS Security Best Practices. |
 | Chưa quen với việc đánh giá kiến trúc AWS. | Tham khảo sáu trụ cột của Well-Architected Framework. |
-
-## Tài liệu tham khảo
-
-- [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/)
-- [AWS Architecture Center](https://aws.amazon.com/architecture/)
-- [AWS Pricing Calculator](https://calculator.aws/)
-- [AWS Cost Management](https://docs.aws.amazon.com/cost-management/latest/userguide/billing-getting-started.html)
-- [Cost and Usage Management](https://000064.awsfcaj.com/)
-- [Security Compliance with AWS Security Hub](https://000018.awsfcaj.com/)
-- [S3 Security Best Practices](https://000069.awsfcaj.com/)
-- [Draw.io](https://app.diagrams.net/)

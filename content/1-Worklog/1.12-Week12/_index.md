@@ -23,13 +23,13 @@ pre: " <b> 1.12. </b> "
 
 ## Tasks Completed During the Week
 
-| Day | Task | Start Date | Completion Date | Reference |
+| Day | Task | Start Date | Completion Date | Reference Materials |
 |---|---|---|---|---|
-| Tuesday | Clone the Backend and Frontend repositories, configure PostgreSQL, and run the project on localhost. | 24/11/2026 | 24/11/2026 | GitHub Project Repository |
-| Wednesday | Explore the project structure, REST APIs, Serverless architecture, and data processing flow. | 25/11/2026 | 25/11/2026 | AWS Architecture Center |
-| Thursday | Learn about CloudFront, Route 53, ACM, and image processing using S3 and Lambda. | 26/11/2026 | 26/11/2026 | AWS Documentation |
-| Friday | Develop the shopping cart feature, test the user interface, and push source code updates to GitHub. | 27/11/2026 | 27/11/2026 | Student Market Repository |
-| Sunday | Summarize the project architecture, review AWS knowledge, and finalize the Worklog. | 29/11/2026 | 29/11/2026 | AWS Well-Architected Framework |
+| Monday | Clone the backend and frontend source code, configure PostgreSQL, and run the project on localhost. | 23/11/2026 | 23/11/2026 | [Backend Repository](https://github.com/AWS-Final-Project-Season-4/student-flea-market-be), [Frontend Repository](https://github.com/AWS-Final-Project-Season-4/student-flea-market-fe) |
+| Tuesday | Explore the project structure, REST APIs, Serverless Architecture, and data processing flows. | 24/11/2026 | 24/11/2026 | [Building Serverless APIs](https://000066.awsfcaj.com/), [Serverless Backend](https://000078.awsfcaj.com/) |
+| Wednesday | Learn about CloudFront, Route 53, ACM, and the image processing workflow using S3 and Lambda. | 25/11/2026 | 25/11/2026 | [Amazon CloudFront](https://000094.awsfcaj.com/), [Amazon Route 53](https://000010.awsfcaj.com/), [Custom Domains and SSL](https://000082.awsfcaj.com/), [Serverless Backend](https://000078.awsfcaj.com/) |
+| Thursday | Develop the shopping cart feature, test the user interface, and push source code updates to GitHub. | 26/11/2026 | 26/11/2026 | [Frontend Repository](https://github.com/AWS-Final-Project-Season-4/student-flea-market-fe) |
+| Friday | Summarize the project architecture, review AWS knowledge, and complete the Worklog. | 27/11/2026 | 27/11/2026 | [Optimizing the system on AWS](https://cloudjourney.awsfcaj.com/3-optimize/), [Application Modernization on AWS](https://cloudjourney.awsfcaj.com/4-mordenize/) |
 
 ## Learning and Practical Activities
 
@@ -261,19 +261,6 @@ This workflow reduces the workload on the Backend API and optimizes image file s
 | Limited understanding of the project's Serverless architecture. | Analyzed the role of each AWS service and the system's data flow. |
 | Concerns about unexpected AWS costs. | Reviewed AWS Billing, AWS Credits, and managed unused resources. |
 
-## References
-
-- [Student Market Backend](https://github.com/AWS-Final-Project-Season-4/student-flea-market-be)
-- [Student Market Frontend](https://github.com/AWS-Final-Project-Season-4/student-flea-market-fe)
-- [Content Delivery with Amazon CloudFront](https://000094.awsfcaj.com/)
-- [Hybrid DNS Management with Amazon Route 53](https://000010.awsfcaj.com/)
-- [Custom Domains and SSL for Serverless Applications](https://000082.awsfcaj.com/)
-- [Cost and Usage Management](https://000064.awsfcaj.com/)
-- [AWS SAM Developer Guide](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/)
-- [Amazon S3 Presigned URL](https://docs.aws.amazon.com/AmazonS3/latest/userguide/PresignedUrlUploadObject.html)
-- [Amazon CloudFront OAC](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-restricting-access-to-s3.html)
-- [AWS WAF Developer Guide](https://docs.aws.amazon.com/waf/latest/developerguide/)
-- [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/)
 
 ## Plans After the Program
 

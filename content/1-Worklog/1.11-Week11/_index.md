@@ -22,13 +22,13 @@ pre: " <b> 1.11. </b> "
 
 ## Tasks Completed During the Week
 
-| Day | Task | Start Date | Completion Date | Reference |
+| Day | Task | Start Date | Completion Date | Reference Materials |
 |---|---|---|---|---|
-| Wednesday | Learn about the six pillars of the AWS Well-Architected Framework. | 18/11/2026 | 18/11/2026 | AWS Well-Architected Framework |
-| Thursday | Review IAM, MFA, Least Privilege, and AWS account security. | 19/11/2026 | 19/11/2026 | AWS Security Documentation |
-| Friday | Review Security Groups, VPC, EC2, RDS, and learn about S3 security. | 20/11/2026 | 20/11/2026 | AWS Security Best Practices |
-| Saturday | Learn about Cost Explorer, Pricing Calculator, and cost optimization strategies. | 21/11/2026 | 21/11/2026 | Cost and Usage Management |
-| Monday | Summarize the system architecture, learn how to write project documentation, and finalize the Worklog. | 23/11/2026 | 23/11/2026 | AWS Architecture Center |
+| Monday | Learn about the six pillars of the AWS Well-Architected Framework. | 23/11/2026 | 23/11/2026 | [Optimizing the system on AWS](https://cloudjourney.awsfcaj.com/3-optimize/) |
+| Tuesday | Review IAM, MFA, the Principle of Least Privilege, and AWS account security. | 24/11/2026 | 24/11/2026 | [AWS IAM](https://000002.awsfcaj.com/), [IAM Policies and Conditions](https://000044.awsfcaj.com/) |
+| Wednesday | Review Security Groups, VPC, EC2, and RDS configurations, and learn about S3 security. | 25/11/2026 | 25/11/2026 | [Amazon VPC](https://000003.awsfcaj.com/), [Amazon EC2](https://000004.awsfcaj.com/), [Amazon RDS](https://000005.awsfcaj.com/), [S3 Security Best Practices](https://000069.awsfcaj.com/) |
+| Thursday | Learn about Cost Explorer, AWS Pricing Calculator, and cost optimization methods. | 26/11/2026 | 26/11/2026 | [Cost and Usage Management](https://000064.awsfcaj.com/), [Cost Visualization and Analytics](https://000034.awsfcaj.com/) |
+| Friday | Summarize the system architecture, learn how to prepare project documentation, and complete the Worklog. | 27/11/2026 | 27/11/2026 | [Optimizing the system on AWS](https://cloudjourney.awsfcaj.com/3-optimize/), [Application Modernization on AWS](https://cloudjourney.awsfcaj.com/4-mordenize/) |
 
 ## Learning and Practical Activities
 
@@ -151,13 +151,3 @@ Explore ways to improve the architecture through:
 | Limited knowledge of system security assessment. | Review IAM, MFA, Security Groups, and AWS Security Best Practices. |
 | Limited experience in evaluating AWS architectures. | Refer to the six pillars of the AWS Well-Architected Framework. |
 
-## References
-
-- [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/)
-- [AWS Architecture Center](https://aws.amazon.com/architecture/)
-- [AWS Pricing Calculator](https://calculator.aws/)
-- [AWS Cost Management](https://docs.aws.amazon.com/cost-management/latest/userguide/billing-getting-started.html)
-- [Cost and Usage Management](https://000064.awsfcaj.com/)
-- [Security Compliance with AWS Security Hub](https://000018.awsfcaj.com/)
-- [S3 Security Best Practices](https://000069.awsfcaj.com/)
-- [Draw.io](https://app.diagrams.net/)

@@ -22,13 +22,13 @@ pre: " <b> 1.10. </b> "
 
 ## Tasks Completed During the Week
 
-| Day | Task | Start Date | Completion Date | Reference |
+| Day | Task | Start Date | Completion Date | Reference Materials |
 |---|---|---|---|---|
-| Wednesday | Learn about AWS IoT Core, MQTT, Publish/Subscribe, Topics, and QoS. | 11/11/2026 | 11/11/2026 | AWS IoT Core |
-| Thursday | Learn about IoT Things, Certificates, IoT Policies, and device security. | 12/11/2026 | 12/11/2026 | AWS IoT Documentation |
-| Friday | Explore IoT Rules and integration with Lambda, S3, DynamoDB, and AWS Glue. | 13/11/2026 | 13/11/2026 | AWS IoT Rules and AWS Glue |
-| Monday | Learn about CI/CD, GitHub Actions, Workflows, Jobs, Steps, and Runners. | 16/11/2026 | 16/11/2026 | GitHub Actions |
-| Tuesday | Explore automated Docker image builds, application deployment, and GitHub Secrets. Review knowledge and complete the Worklog. | 17/11/2026 | 17/11/2026 | AWS CodePipeline |
+| Monday | Learn about AWS IoT Core, MQTT, Publish/Subscribe, Topics, and Quality of Service (QoS). | 16/11/2026 | 16/11/2026 | No corresponding workshop in the FCAJ resource list |
+| Tuesday | Learn about IoT Things, Certificates, IoT Policies, and device security. | 17/11/2026 | 17/11/2026 | [AWS IAM](https://000002.awsfcaj.com/), [IAM Policies and Conditions](https://000044.awsfcaj.com/) |
+| Wednesday | Learn about IoT Rules and integration with Lambda, S3, DynamoDB, and AWS Glue. | 18/11/2026 | 18/11/2026 | [Serverless Backend with Lambda, S3 and DynamoDB](https://000078.awsfcaj.com/), [AWS Glue and Amazon Athena](https://000040.awsfcaj.com/) |
+| Thursday | Learn about CI/CD, GitHub Actions, Workflows, Jobs, Steps, and Runners. | 19/11/2026 | 19/11/2026 | [CI/CD Pipeline with AWS CodePipeline](https://000017.awsfcaj.com/), [CI/CD for Application Release](https://000051.awsfcaj.com/) |
+| Friday | Learn about automated Docker image builds, application deployment, and securing GitHub Secrets. Review learned concepts and update the Worklog. | 20/11/2026 | 20/11/2026 | [Containerization with Docker](https://000015.awsfcaj.com/), [DevOps with AWS CodePipeline](https://000152.awsfcaj.com/) |
 
 ## Learning and Practical Activities
 
@@ -196,13 +196,3 @@ Docker Hub credentials and SSH private keys should be managed using GitHub Secre
 | Limited familiarity with GitHub Actions workflows. | Review YAML structures and sample workflows. |
 | Concerns about exposing credentials in CI/CD pipelines. | Learn about GitHub Secrets and the principle of least privilege. |
 
-## References
-
-- [AWS IoT Core Overview](https://docs.aws.amazon.com/iot/latest/developerguide/what-is-aws-iot.html)
-- [AWS IoT Core Getting Started](https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html)
-- [AWS IoT Rules](https://docs.aws.amazon.com/iot/latest/developerguide/iot-rules.html)
-- [AWS Glue Overview](https://docs.aws.amazon.com/glue/latest/dg/what-is-glue.html)
-- [GitHub Actions Documentation](https://docs.github.com/en/actions)
-- [Deploying CI/CD with ECS Container](https://000017.awsfcaj.com/)
-- [CI/CD with GitHub Actions](https://000017.awsfcaj.com/4-cicd-github/)
-- [Deploy Applications to EC2 with AWS CodePipeline](https://000023.awsfcaj.com/)

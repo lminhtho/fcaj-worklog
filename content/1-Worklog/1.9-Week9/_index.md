@@ -22,13 +22,13 @@ pre: " <b> 1.9. </b> "
 
 ## Tasks Completed During the Week
 
-| Day | Task | Start Date | Completion Date | Reference |
+| Day | Task | Start Date | Completion Date | Reference Materials |
 |---|---|---|---|---|
-| Thursday | Learn about Monitoring, Logging, Metrics, and Amazon CloudWatch. | 05/11/2026 | 05/11/2026 | AWS CloudWatch Documentation |
-| Friday | Practice monitoring EC2 and RDS, and explore CloudWatch Dashboards. | 06/11/2026 | 06/11/2026 | Amazon CloudWatch |
-| Saturday | Create an SNS Topic and learn about CloudWatch Alarms and email notifications. | 07/11/2026 | 07/11/2026 | Amazon SNS Documentation |
-| Monday | Learn about AWS CloudTrail, Docker, Images, and Containers. | 09/11/2026 | 09/11/2026 | AWS CloudTrail and Docker |
-| Tuesday | Practice using AWS CLI, review resources, and monitor AWS costs. | 10/11/2026 | 10/11/2026 | AWS CLI Documentation |
+| Monday | Learn about Monitoring, Logging, Metrics, and Amazon CloudWatch. | 09/11/2026 | 09/11/2026 | [Amazon CloudWatch](https://000008.awsfcaj.com/) |
+| Tuesday | Practice monitoring EC2 and RDS resources and learn about CloudWatch Dashboards. | 10/11/2026 | 10/11/2026 | [Amazon CloudWatch](https://000008.awsfcaj.com/), [CloudWatch Advanced](https://000036.awsfcaj.com/) |
+| Wednesday | Create an SNS Topic and learn about CloudWatch Alarms and email notifications. | 11/11/2026 | 11/11/2026 | [Amazon CloudWatch](https://000008.awsfcaj.com/), [Messaging Systems with SQS and SNS](https://000077.awsfcaj.com/) |
+| Thursday | Learn about AWS CloudTrail, Docker, Images, and Containers. | 12/11/2026 | 12/11/2026 | [Containerization with Docker](https://000015.awsfcaj.com/) |
+| Friday | Practice using AWS CLI, inspect AWS resources, and monitor AWS costs. | 13/11/2026 | 13/11/2026 | [AWS CLI](https://000011.awsfcaj.com/), [AWS Budgets](https://000007.awsfcaj.com/), [Cost and Usage Management](https://000064.awsfcaj.com/) |
 
 ## Learning and Practical Activities
 
@@ -177,13 +177,3 @@ docker stats
 | Difficulty distinguishing between Docker Images and Containers. | Refer to Docker documentation and explore the container build and run processes. |
 | Concerns about additional resource monitoring costs. | Review AWS Billing and delete unused resources. |
 
-## References
-
-- [Amazon CloudWatch Concepts](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html)
-- [Amazon CloudWatch Logs](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/WhatIsCloudWatchLogs.html)
-- [Amazon SNS](https://docs.aws.amazon.com/sns/latest/dg/welcome.html)
-- [AWS CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html)
-- [AWS CLI Documentation](https://docs.aws.amazon.com/cli/latest/userguide/)
-- [Deploy Application on Docker](https://000015.awsfcaj.com/)
-- [Docker Compose](https://000015.awsfcaj.com/7-docker-compose/)
-- [Docker Documentation](https://docs.docker.com/)

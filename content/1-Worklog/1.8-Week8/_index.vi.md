@@ -24,11 +24,11 @@ pre: " <b> 1.8. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |---|---|---|---|---|
-| Thứ Năm | Tìm hiểu Infrastructure as Code và AWS CloudFormation. | 29/10/2026 | 29/10/2026 | AWS CloudFormation |
-| Thứ Sáu | Tìm hiểu cấu trúc YAML Template, Resources, Parameters và Outputs. | 30/10/2026 | 30/10/2026 | CloudFormation Documentation |
-| Thứ Hai | Tìm hiểu Stack, Change Set, Rollback và AWS SAM. | 02/11/2026 | 02/11/2026 | AWS SAM Documentation |
-| Thứ Ba | Tìm hiểu React, Vite, Axios và cách kết nối Frontend với Backend API. | 03/11/2026 | 03/11/2026 | Frontend Development for Serverless APIs |
-| Thứ Tư | Tìm hiểu CORS, S3 Static Hosting, quản lý và dọn dẹp tài nguyên. | 04/11/2026 | 04/11/2026 | Amazon S3 Documentation |
+| Thứ Hai | Tìm hiểu Infrastructure as Code và AWS CloudFormation. | 02/11/2026 | 02/11/2026 | [AWS CloudFormation](https://000037.awsfcaj.com/), [Infrastructure as Code](https://000102.awsfcaj.com/) |
+| Thứ Ba | Tìm hiểu cấu trúc YAML Template, Resources, Parameters và Outputs. | 03/11/2026 | 03/11/2026 | [AWS CloudFormation](https://000037.awsfcaj.com/) |
+| Thứ Tư | Tìm hiểu Stack, Change Set, Rollback và AWS SAM. | 04/11/2026 | 04/11/2026 | [AWS CloudFormation](https://000037.awsfcaj.com/), [Deployment Automation with AWS SAM](https://000080.awsfcaj.com/) |
+| Thứ Năm | Tìm hiểu React, Vite, Axios và cách kết nối Frontend với Backend API. | 05/11/2026 | 05/11/2026 | [Frontend Development for Serverless APIs](https://000079.awsfcaj.com/), [Frontend Integration with API Gateway](https://000135.awsfcaj.com/) |
+| Thứ Sáu | Tìm hiểu CORS, S3 Static Hosting, quản lý và dọn dẹp tài nguyên. | 06/11/2026 | 06/11/2026 | [Static Website Hosting with Amazon S3](https://000057.awsfcaj.com/), [AWS CloudFormation](https://000037.awsfcaj.com/) |
 
 ## Nội dung học tập và thực hành
 
@@ -151,14 +151,4 @@ CloudFormation và AWS SAM hỗ trợ quản lý các tài nguyên trong kiến 
 | Lo ngại tài nguyên còn tồn tại sau khi xóa Stack. | Tìm hiểu DeletionPolicy và kiểm tra AWS Console sau khi dọn dẹp. |
 
 
-## Tài liệu tham khảo
-
-- [AWS CloudFormation Getting Started](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/GettingStarted.html)
-- [CloudFormation Template Anatomy](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/template-anatomy.html)
-- [AWS SAM Getting Started](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-getting-started.html)
-- [Frontend Development for Serverless APIs](https://000079.awsfcaj.com/)
-- [Frontend Integration with API Gateway](https://000135.awsfcaj.com/)
-- [Static Website Hosting with Amazon S3](https://000057.awsfcaj.com/)
-- [React Documentation](https://react.dev/)
-- [Vite Documentation](https://vite.dev/)
 

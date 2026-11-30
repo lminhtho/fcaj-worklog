@@ -22,13 +22,13 @@ pre: " <b> 1.7. </b> "
 
 ## Tasks Completed During the Week
 
-| Day | Task | Start Date | Completion Date | Reference |
+| Day | Task | Start Date | Completion Date | Reference Materials |
 |---|---|---|---|---|
-| Friday | Learn about Serverless Architecture and AWS Lambda. | 23/10/2026 | 23/10/2026 | AWS Lambda Documentation |
-| Saturday | Practice creating a Lambda function and learn about Handler, Memory, and Timeout configurations. | 24/10/2026 | 24/10/2026 | AWS Lambda Getting Started |
-| Monday | Learn about API Gateway, HTTP APIs, Routes, and Integrations. | 26/10/2026 | 26/10/2026 | Amazon API Gateway |
-| Tuesday | Learn about IAM Execution Roles and building product management APIs with DynamoDB. | 27/10/2026 | 27/10/2026 | AWS Lambda and DynamoDB |
-| Wednesday | Learn about API testing using Postman, CloudWatch Logs, and error handling. | 28/10/2026 | 28/10/2026 | AWS Documentation |
+| Monday | Learn about Serverless Architecture and AWS Lambda. | 26/10/2026 | 26/10/2026 | [AWS Lambda](https://000022.awsfcaj.com/), [Serverless Backend](https://000078.awsfcaj.com/) |
+| Tuesday | Practice creating a Lambda function and learn about Handlers, Memory, and Timeout settings. | 27/10/2026 | 27/10/2026 | [AWS Lambda](https://000022.awsfcaj.com/) |
+| Wednesday | Learn about API Gateway, HTTP APIs, Routes, and Integrations. | 28/10/2026 | 28/10/2026 | [Building Serverless APIs](https://000066.awsfcaj.com/), [API Gateway](https://000135.awsfcaj.com/) |
+| Thursday | Learn about IAM Execution Roles and build a product management API using DynamoDB. | 29/10/2026 | 29/10/2026 | [AWS IAM](https://000002.awsfcaj.com/), [Building Serverless CRUD with Lambda and DynamoDB](https://000133.awsfcaj.com/) |
+| Friday | Learn about API testing with Postman, CloudWatch Logs, and error handling. | 30/10/2026 | 30/10/2026 | [Building Serverless APIs](https://000066.awsfcaj.com/), [Monitoring Serverless Applications](https://000085.awsfcaj.com/) |
 
 ## Learning and Practical Activities
 
@@ -129,10 +129,3 @@ Explore how to integrate API Gateway with Lambda and use Postman to test HTTP re
 | Limited experience in REST API design. | Review HTTP methods such as GET, POST, PUT, and DELETE. |
 | Limited understanding of Lambda error troubleshooting. | Learn about CloudWatch Logs and HTTP status codes. |
 
-## References
-
-- [AWS Lambda](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)
-- [Lambda Best Practices](https://docs.aws.amazon.com/lambda/latest/dg/best-practices.html)
-- [Amazon API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api.html)
-- [Amazon DynamoDB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GettingStartedDynamoDB.html)
-- [Postman](https://www.postman.com/)

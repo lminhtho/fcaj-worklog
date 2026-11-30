@@ -24,11 +24,11 @@ pre: " <b> 1.10. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |---|---|---|---|---|
-| Thứ Tư | Tìm hiểu AWS IoT Core, MQTT, Publish/Subscribe, Topic và QoS. | 11/11/2026 | 11/11/2026 | AWS IoT Core |
-| Thứ Năm | Tìm hiểu IoT Thing, Certificate, IoT Policy và bảo mật thiết bị. | 12/11/2026 | 12/11/2026 | AWS IoT Documentation |
-| Thứ Sáu | Tìm hiểu IoT Rules, tích hợp Lambda, S3, DynamoDB và AWS Glue. | 13/11/2026 | 13/11/2026 | AWS IoT Rules và AWS Glue |
-| Thứ Hai | Tìm hiểu CI/CD, GitHub Actions, Workflow, Job, Step và Runner. | 16/11/2026 | 16/11/2026 | GitHub Actions |
-| Thứ Ba | Tìm hiểu tự động build Docker Image, triển khai ứng dụng và bảo mật GitHub Secrets. Ôn tập và viết Worklog. | 17/11/2026 | 17/11/2026 | AWS CodePipeline |
+| Thứ Hai | Tìm hiểu AWS IoT Core, MQTT, Publish/Subscribe, Topic và QoS. | 16/11/2026 | 16/11/2026 | Chưa có Workshop tương ứng trong danh sách FCAJ |
+| Thứ Ba | Tìm hiểu IoT Thing, Certificate, IoT Policy và bảo mật thiết bị. | 17/11/2026 | 17/11/2026 | [AWS IAM](https://000002.awsfcaj.com/), [IAM Policies and Conditions](https://000044.awsfcaj.com/) |
+| Thứ Tư | Tìm hiểu IoT Rules, tích hợp Lambda, S3, DynamoDB và AWS Glue. | 18/11/2026 | 18/11/2026 | [Serverless Backend with Lambda, S3 and DynamoDB](https://000078.awsfcaj.com/), [AWS Glue and Amazon Athena](https://000040.awsfcaj.com/) |
+| Thứ Năm | Tìm hiểu CI/CD, GitHub Actions, Workflow, Job, Step và Runner. | 19/11/2026 | 19/11/2026 | [CI/CD Pipeline with AWS CodePipeline](https://000017.awsfcaj.com/), [CI/CD for Application Release](https://000051.awsfcaj.com/) |
+| Thứ Sáu | Tìm hiểu tự động build Docker Image, triển khai ứng dụng và bảo mật GitHub Secrets. Ôn tập và viết Worklog. | 20/11/2026 | 20/11/2026 | [Containerization with Docker](https://000015.awsfcaj.com/), [DevOps with AWS CodePipeline](https://000152.awsfcaj.com/) |
 
 ## Nội dung học tập và thực hành
 
@@ -196,13 +196,3 @@ Thông tin đăng nhập Docker Hub và SSH Private Key cần được quản l�
 | Chưa quen với GitHub Actions Workflow. | Tham khảo cấu trúc YAML và các Workflow mẫu. |
 | Lo ngại lộ thông tin đăng nhập trong CI/CD. | Tìm hiểu GitHub Secrets và nguyên tắc Least Privilege. |
 
-## Tài liệu tham khảo
-
-- [AWS IoT Core Overview](https://docs.aws.amazon.com/iot/latest/developerguide/what-is-aws-iot.html)
-- [AWS IoT Core Getting Started](https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html)
-- [AWS IoT Rules](https://docs.aws.amazon.com/iot/latest/developerguide/iot-rules.html)
-- [AWS Glue Overview](https://docs.aws.amazon.com/glue/latest/dg/what-is-glue.html)
-- [GitHub Actions Documentation](https://docs.github.com/en/actions)
-- [Deploying CI/CD with ECS Container](https://000017.awsfcaj.com/)
-- [CI/CD with GitHub Actions](https://000017.awsfcaj.com/4-cicd-github/)
-- [Deploy Applications to EC2 with AWS CodePipeline](https://000023.awsfcaj.com/)

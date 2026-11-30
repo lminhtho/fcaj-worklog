@@ -21,13 +21,13 @@ pre: " <b> 1.5. </b> "
 
 ## Tasks Completed During the Week
 
-| Day | Task | Start Date | Completion Date | Reference |
+| Day | Task | Start Date | Completion Date | Reference Materials |
 |---|---|---|---|---|
-| Saturday | Learn about IPv4 and CIDR, and practice creating a VPC. | 10/10/2026 | 10/10/2026 | Amazon VPC Documentation |
-| Monday | Create public subnets, private subnets, an Internet Gateway, and Route Tables. | 12/10/2026 | 12/10/2026 | AWS VPC Documentation |
-| Tuesday | Configure a NAT Gateway and explore Internet connectivity flows. | 13/10/2026 | 13/10/2026 | AWS NAT Gateway |
-| Wednesday | Learn about and configure Security Groups, and distinguish them from Network ACLs. | 14/10/2026 | 14/10/2026 | AWS VPC Security |
-| Thursday | Learn about VPC Endpoints, review network configurations, and clean up resources. | 15/10/2026 | 15/10/2026 | AWS VPC Endpoints |
+| Monday | Learn about IPv4 and CIDR, and practice creating a VPC. | 12/10/2026 | 12/10/2026 | [Amazon VPC](https://000003.awsfcaj.com/) |
+| Tuesday | Create Public Subnets, Private Subnets, an Internet Gateway, and Route Tables. | 13/10/2026 | 13/10/2026 | [Amazon VPC](https://000003.awsfcaj.com/), [Networking on AWS Workshop](https://000092.awsfcaj.com/) |
+| Wednesday | Configure a NAT Gateway and understand Internet connectivity flows. | 14/10/2026 | 14/10/2026 | [Amazon VPC](https://000003.awsfcaj.com/) |
+| Thursday | Learn about and configure Security Groups, and distinguish them from Network ACLs. | 15/10/2026 | 15/10/2026 | [Amazon VPC](https://000003.awsfcaj.com/), [Networking on AWS Workshop](https://000092.awsfcaj.com/) |
+| Friday | Learn about VPC Endpoints, verify network configurations, and clean up resources. | 16/10/2026 | 16/10/2026 | [Amazon VPC](https://000003.awsfcaj.com/), [VPC Endpoints](https://000111.awsfcaj.com/) |
 
 ## Learning and Practical Activities
 
@@ -108,11 +108,3 @@ Practice configuring a Security Group for the web server, restricting SSH access
 | Encountered difficulties establishing an SSH connection to EC2. | Verify the Route Table, public IPv4 address, and Security Group. |
 | NAT Gateway may incur additional costs. | Delete the NAT Gateway after completing practical exercises. |
 
-## References
-
-- [Amazon VPC](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html)
-- [NAT Gateway](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html)
-- [Route Tables](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Route_Tables.html)
-- [VPC Security Groups](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html)
-- [Network ACLs](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html)
-- [S3 Gateway Endpoints](https://docs.aws.amazon.com/vpc/latest/privatelink/gateway-endpoints.html)

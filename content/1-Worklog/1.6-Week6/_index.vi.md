@@ -24,11 +24,11 @@ pre: " <b> 1.6. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |---|---|---|---|---|
-| Thứ Sáu | Tìm hiểu Relational Database, NoSQL, Schema và Transaction. | 16/10/2026 | 16/10/2026 | AWS Database Documentation |
-| Thứ Hai | Tạo DB Subnet Group, Security Group và Amazon RDS MySQL. | 19/10/2026 | 19/10/2026 | Amazon RDS Documentation |
-| Thứ Ba | Kết nối EC2 với RDS, tạo Database và thực hiện các câu lệnh SQL. | 20/10/2026 | 20/10/2026 | Amazon RDS Getting Started |
-| Thứ Tư | Tìm hiểu DynamoDB, Partition Key, Sort Key, Query và Scan. | 21/10/2026 | 21/10/2026 | Amazon DynamoDB Documentation |
-| Thứ Năm | Tìm hiểu Multi-AZ, Read Replica, Backup và quản lý chi phí Database. | 22/10/2026 | 22/10/2026 | AWS Database Documentation |
+| Thứ Hai | Tìm hiểu Relational Database, NoSQL, Schema và Transaction. | 19/10/2026 | 19/10/2026 | [Amazon RDS](https://000005.awsfcaj.com/), [Amazon DynamoDB](https://000060.awsfcaj.com/) |
+| Thứ Ba | Tạo DB Subnet Group, Security Group và Amazon RDS MySQL. | 20/10/2026 | 20/10/2026 | [Amazon RDS](https://000005.awsfcaj.com/), [Amazon VPC](https://000003.awsfcaj.com/) |
+| Thứ Tư | Kết nối EC2 với RDS, tạo Database và thực hiện các câu lệnh SQL. | 21/10/2026 | 21/10/2026 | [Amazon RDS](https://000005.awsfcaj.com/), [Amazon EC2](https://000004.awsfcaj.com/) |
+| Thứ Năm | Tìm hiểu DynamoDB, Partition Key, Sort Key, Query và Scan. | 22/10/2026 | 22/10/2026 | [Amazon DynamoDB](https://000060.awsfcaj.com/) |
+| Thứ Sáu | Tìm hiểu Multi-AZ, Read Replica, Backup và quản lý chi phí Database. | 23/10/2026 | 23/10/2026 | [Amazon RDS](https://000005.awsfcaj.com/), [AWS Backup](https://000013.awsfcaj.com/), [Cost and Usage Management](https://000064.awsfcaj.com/) |
 
 ## Nội dung học tập và thực hành
 
@@ -153,10 +153,3 @@ Dữ liệu sản phẩm mẫu:
 | EC2 chưa có MySQL Client. | Cài đặt MySQL Client trên Ubuntu. |
 | Lo ngại Database phát sinh chi phí. | Theo dõi AWS Billing và dọn dẹp tài nguyên khi không còn sử dụng. |
 
-## Tài liệu tham khảo
-
-- [Amazon RDS Getting Started](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_GettingStarted.html)
-- [Amazon RDS High Availability](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.MultiAZ.html)
-- [Amazon RDS Pricing](https://aws.amazon.com/rds/pricing/)
-- [DynamoDB Core Components](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.CoreComponents.html)
-- [Amazon DynamoDB Getting Started](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GettingStartedDynamoDB.html)

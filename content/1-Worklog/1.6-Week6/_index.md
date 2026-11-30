@@ -22,13 +22,13 @@ pre: " <b> 1.6. </b> "
 
 ## Tasks Completed During the Week
 
-| Day | Task | Start Date | Completion Date | Reference |
+| Day | Task | Start Date | Completion Date | Reference Materials |
 |---|---|---|---|---|
-| Friday | Learn about relational databases, NoSQL, schemas, and transactions. | 16/10/2026 | 16/10/2026 | AWS Database Documentation |
-| Monday | Create a DB Subnet Group, Security Group, and Amazon RDS MySQL instance. | 19/10/2026 | 19/10/2026 | Amazon RDS Documentation |
-| Tuesday | Connect EC2 to RDS, create a database, and execute SQL statements. | 20/10/2026 | 20/10/2026 | Amazon RDS Getting Started |
-| Wednesday | Learn about DynamoDB, Partition Keys, Sort Keys, Query, and Scan. | 21/10/2026 | 21/10/2026 | Amazon DynamoDB Documentation |
-| Thursday | Learn about Multi-AZ, Read Replicas, backups, and database cost management. | 22/10/2026 | 22/10/2026 | AWS Database Documentation |
+| Monday | Learn about relational databases, NoSQL, schemas, and transactions. | 19/10/2026 | 19/10/2026 | [Amazon RDS](https://000005.awsfcaj.com/), [Amazon DynamoDB](https://000060.awsfcaj.com/) |
+| Tuesday | Create a DB Subnet Group, Security Group, and Amazon RDS MySQL instance. | 20/10/2026 | 20/10/2026 | [Amazon RDS](https://000005.awsfcaj.com/), [Amazon VPC](https://000003.awsfcaj.com/) |
+| Wednesday | Connect an EC2 instance to RDS, create a database, and execute SQL statements. | 21/10/2026 | 21/10/2026 | [Amazon RDS](https://000005.awsfcaj.com/), [Amazon EC2](https://000004.awsfcaj.com/) |
+| Thursday | Learn about DynamoDB, Partition Keys, Sort Keys, Query, and Scan operations. | 22/10/2026 | 22/10/2026 | [Amazon DynamoDB](https://000060.awsfcaj.com/) |
+| Friday | Learn about Multi-AZ deployments, Read Replicas, backups, and database cost management. | 23/10/2026 | 23/10/2026 | [Amazon RDS](https://000005.awsfcaj.com/), [AWS Backup](https://000013.awsfcaj.com/), [Cost and Usage Management](https://000064.awsfcaj.com/) |
 
 ## Learning and Practical Activities
 
@@ -153,10 +153,3 @@ Sample product data:
 | MySQL Client was not installed on the EC2 instance. | Install MySQL Client on Ubuntu. |
 | Concerns about additional database costs. | Monitor AWS Billing and clean up unused resources. |
 
-## References
-
-- [Amazon RDS Getting Started](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_GettingStarted.html)
-- [Amazon RDS High Availability](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.MultiAZ.html)
-- [Amazon RDS Pricing](https://aws.amazon.com/rds/pricing/)
-- [DynamoDB Core Components](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.CoreComponents.html)
-- [Amazon DynamoDB Getting Started](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GettingStartedDynamoDB.html)

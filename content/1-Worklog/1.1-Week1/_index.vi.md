@@ -54,10 +54,3 @@ pre: " <b> 1.1. </b> "
 | Chưa quen với giao diện AWS Console. | Tìm hiểu cách tìm kiếm và điều hướng giữa các dịch vụ. |
 | Lo ngại phát sinh chi phí khi thực hành. | Tìm hiểu AWS Free Tier, AWS Credits và AWS Budgets. |
 
-## Tài liệu tham khảo
-
-- [AWS Cloud Practitioner](https://aws.amazon.com/training/learn-about/cloud-practitioner/)
-- [AWS Global Infrastructure](https://aws.amazon.com/about-aws/global-infrastructure/)
-- [AWS Shared Responsibility Model](https://aws.amazon.com/compliance/shared-responsibility-model/)
-- [AWS Free Tier](https://aws.amazon.com/free/)
-- [AWS Budgets](https://aws.amazon.com/aws-cost-management/aws-budgets/)

@@ -24,11 +24,11 @@ pre: " <b> 1.9. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |---|---|---|---|---|
-| Thứ Năm | Tìm hiểu Monitoring, Logging, Metrics và Amazon CloudWatch. | 05/11/2026 | 05/11/2026 | AWS CloudWatch Documentation |
-| Thứ Sáu | Thực hành giám sát EC2, RDS và tìm hiểu CloudWatch Dashboard. | 06/11/2026 | 06/11/2026 | Amazon CloudWatch |
-| Thứ Bảy | Tạo SNS Topic, tìm hiểu CloudWatch Alarm và cảnh báo qua Email. | 07/11/2026 | 07/11/2026 | Amazon SNS Documentation |
-| Thứ Hai | Tìm hiểu AWS CloudTrail, Docker, Image và Container. | 09/11/2026 | 09/11/2026 | AWS CloudTrail và Docker |
-| Thứ Ba | Thực hành AWS CLI, kiểm tra tài nguyên và theo dõi chi phí AWS. | 10/11/2026 | 10/11/2026 | AWS CLI Documentation |
+| Thứ Hai | Tìm hiểu Monitoring, Logging, Metrics và Amazon CloudWatch. | 09/11/2026 | 09/11/2026 | [Amazon CloudWatch](https://000008.awsfcaj.com/) |
+| Thứ Ba | Thực hành giám sát EC2, RDS và tìm hiểu CloudWatch Dashboard. | 10/11/2026 | 10/11/2026 | [Amazon CloudWatch](https://000008.awsfcaj.com/), [CloudWatch Advanced](https://000036.awsfcaj.com/) |
+| Thứ Tư | Tạo SNS Topic, tìm hiểu CloudWatch Alarm và cảnh báo qua Email. | 11/11/2026 | 11/11/2026 | [Amazon CloudWatch](https://000008.awsfcaj.com/), [Messaging Systems with SQS and SNS](https://000077.awsfcaj.com/) |
+| Thứ Năm | Tìm hiểu AWS CloudTrail, Docker, Image và Container. | 12/11/2026 | 12/11/2026 | [Containerization with Docker](https://000015.awsfcaj.com/) |
+| Thứ Sáu | Thực hành AWS CLI, kiểm tra tài nguyên và theo dõi chi phí AWS. | 13/11/2026 | 13/11/2026 | [AWS CLI](https://000011.awsfcaj.com/), [AWS Budgets](https://000007.awsfcaj.com/), [Cost and Usage Management](https://000064.awsfcaj.com/) |
 
 ## Nội dung học tập và thực hành
 
@@ -177,13 +177,4 @@ docker stats
 | Chưa phân biệt rõ Docker Image và Container. | Tham khảo tài liệu Docker và quy trình build, run Container. |
 | Lo ngại phát sinh chi phí khi giám sát tài nguyên. | Kiểm tra AWS Billing và xóa tài nguyên không còn sử dụng. |
 
-## Tài liệu tham khảo
 
-- [Amazon CloudWatch Concepts](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html)
-- [Amazon CloudWatch Logs](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/WhatIsCloudWatchLogs.html)
-- [Amazon SNS](https://docs.aws.amazon.com/sns/latest/dg/welcome.html)
-- [AWS CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html)
-- [AWS CLI Documentation](https://docs.aws.amazon.com/cli/latest/userguide/)
-- [Deploy Application on Docker](https://000015.awsfcaj.com/)
-- [Docker Compose](https://000015.awsfcaj.com/7-docker-compose/)
-- [Docker Documentation](https://docs.docker.com/)

@@ -23,11 +23,11 @@ pre: " <b> 1.5. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |---|---|---|---|---|
-| Thứ Bảy | Tìm hiểu IPv4, CIDR và thực hành tạo VPC. | 10/10/2026 | 10/10/2026 | Amazon VPC Documentation |
-| Thứ Hai | Tạo Public Subnet, Private Subnet, Internet Gateway và Route Table. | 12/10/2026 | 12/10/2026 | AWS VPC Documentation |
-| Thứ Ba | Cấu hình NAT Gateway và tìm hiểu luồng kết nối Internet. | 13/10/2026 | 13/10/2026 | AWS NAT Gateway |
-| Thứ Tư | Tìm hiểu và cấu hình Security Group, phân biệt với Network ACL. | 14/10/2026 | 14/10/2026 | AWS VPC Security |
-| Thứ Năm | Tìm hiểu VPC Endpoint, kiểm tra cấu hình mạng và dọn dẹp tài nguyên. | 15/10/2026 | 15/10/2026 | AWS VPC Endpoints |
+| Thứ Hai | Tìm hiểu IPv4, CIDR và thực hành tạo VPC. | 12/10/2026 | 12/10/2026 | [Amazon VPC](https://000003.awsfcaj.com/) |
+| Thứ Ba | Tạo Public Subnet, Private Subnet, Internet Gateway và Route Table. | 13/10/2026 | 13/10/2026 | [Amazon VPC](https://000003.awsfcaj.com/), [Networking on AWS Workshop](https://000092.awsfcaj.com/) |
+| Thứ Tư | Cấu hình NAT Gateway và tìm hiểu luồng kết nối Internet. | 14/10/2026 | 14/10/2026 | [Amazon VPC](https://000003.awsfcaj.com/) |
+| Thứ Năm | Tìm hiểu và cấu hình Security Group, phân biệt với Network ACL. | 15/10/2026 | 15/10/2026 | [Amazon VPC](https://000003.awsfcaj.com/), [Networking on AWS Workshop](https://000092.awsfcaj.com/) |
+| Thứ Sáu | Tìm hiểu VPC Endpoint, kiểm tra cấu hình mạng và dọn dẹp tài nguyên. | 16/10/2026 | 16/10/2026 | [Amazon VPC](https://000003.awsfcaj.com/), [VPC Endpoints](https://000111.awsfcaj.com/) |
 
 ## Nội dung học tập và thực hành
 
@@ -108,11 +108,3 @@ Thực hành cấu hình Security Group cho Web Server, giới hạn SSH theo đ
 | Gặp khó khăn khi kết nối SSH đến EC2. | Kiểm tra Route Table, Public IPv4 và Security Group. |
 | NAT Gateway có nguy cơ phát sinh chi phí. | Xóa NAT Gateway sau khi hoàn thành bài thực hành. |
 
-## Tài liệu tham khảo
-
-- [Amazon VPC](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html)
-- [NAT Gateway](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html)
-- [Route Tables](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Route_Tables.html)
-- [VPC Security Groups](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html)
-- [Network ACLs](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html)
-- [S3 Gateway Endpoints](https://docs.aws.amazon.com/vpc/latest/privatelink/gateway-endpoints.html)

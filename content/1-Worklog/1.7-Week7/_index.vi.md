@@ -24,12 +24,11 @@ pre: " <b> 1.7. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |---|---|---|---|---|
-| Thứ Sáu | Tìm hiểu Serverless Architecture và AWS Lambda. | 23/10/2026 | 23/10/2026 | AWS Lambda Documentation |
-| Thứ Bảy | Thực hành khởi tạo Lambda Function, tìm hiểu Handler, Memory và Timeout. | 24/10/2026 | 24/10/2026 | AWS Lambda Getting Started |
-| Thứ Hai | Tìm hiểu API Gateway, HTTP API, Route và Integration. | 26/10/2026 | 26/10/2026 | Amazon API Gateway |
-| Thứ Ba | Tìm hiểu IAM Execution Role và xây dựng API quản lý sản phẩm với DynamoDB. | 27/10/2026 | 27/10/2026 | AWS Lambda và DynamoDB |
-| Thứ Tư | Tìm hiểu kiểm thử API bằng Postman, CloudWatch Logs và xử lý lỗi. | 28/10/2026 | 28/10/2026 | AWS Documentation |
-
+| Thứ Hai | Tìm hiểu Serverless Architecture và AWS Lambda. | 26/10/2026 | 26/10/2026 | [AWS Lambda](https://000022.awsfcaj.com/), [Serverless Backend](https://000078.awsfcaj.com/) |
+| Thứ Ba | Thực hành khởi tạo Lambda Function, tìm hiểu Handler, Memory và Timeout. | 27/10/2026 | 27/10/2026 | [AWS Lambda](https://000022.awsfcaj.com/) |
+| Thứ Tư | Tìm hiểu API Gateway, HTTP API, Route và Integration. | 28/10/2026 | 28/10/2026 | [Building Serverless APIs](https://000066.awsfcaj.com/), [API Gateway](https://000135.awsfcaj.com/) |
+| Thứ Năm | Tìm hiểu IAM Execution Role và xây dựng API quản lý sản phẩm với DynamoDB. | 29/10/2026 | 29/10/2026 | [AWS IAM](https://000002.awsfcaj.com/), [Building Serverless CRUD with Lambda and DynamoDB](https://000133.awsfcaj.com/) |
+| Thứ Sáu | Tìm hiểu kiểm thử API bằng Postman, CloudWatch Logs và xử lý lỗi. | 30/10/2026 | 30/10/2026 | [Building Serverless APIs](https://000066.awsfcaj.com/), [Monitoring Serverless Applications](https://000085.awsfcaj.com/) |
 ## Nội dung học tập và thực hành
 
 ### 1. Tìm hiểu kiến trúc Serverless
@@ -129,10 +128,4 @@ Tìm hiểu cách tích hợp API Gateway với Lambda và sử dụng Postman �
 | Chưa quen với cách thiết kế REST API. | Tham khảo các phương thức HTTP GET, POST, PUT và DELETE. |
 | Chưa hiểu cách kiểm tra lỗi Lambda. | Tìm hiểu CloudWatch Logs và HTTP Status Code. |
 
-## Tài liệu tham khảo
 
-- [AWS Lambda](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)
-- [Lambda Best Practices](https://docs.aws.amazon.com/lambda/latest/dg/best-practices.html)
-- [Amazon API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api.html)
-- [Amazon DynamoDB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GettingStartedDynamoDB.html)
-- [Postman](https://www.postman.com/)

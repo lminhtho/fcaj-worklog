@@ -25,11 +25,11 @@ pre: " <b> 1.12. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |---|---|---|---|---|
-| Thứ Ba | Clone mã nguồn Backend và Frontend, cấu hình PostgreSQL và chạy dự án trên localhost. | 24/11/2026 | 24/11/2026 | GitHub Project Repository |
-| Thứ Tư | Tìm hiểu cấu trúc dự án, REST API, kiến trúc Serverless và luồng xử lý dữ liệu. | 25/11/2026 | 25/11/2026 | AWS Architecture Center |
-| Thứ Năm | Tìm hiểu CloudFront, Route 53, ACM và quy trình xử lý hình ảnh bằng S3, Lambda. | 26/11/2026 | 26/11/2026 | AWS Documentation |
-| Thứ Sáu | Phát triển chức năng giỏ hàng, kiểm tra giao diện và cập nhật mã nguồn lên GitHub. | 27/11/2026 | 27/11/2026 | Student Market Repository |
-| Chủ Nhật | Tổng hợp kiến trúc dự án, ôn tập kiến thức AWS và hoàn thiện Worklog. | 29/11/2026 | 29/11/2026 | AWS Well-Architected Framework |
+| Thứ Hai | Clone mã nguồn Backend và Frontend, cấu hình PostgreSQL và chạy dự án trên localhost. | 23/11/2026 | 23/11/2026 | [Backend Repository](https://github.com/AWS-Final-Project-Season-4/student-flea-market-be), [Frontend Repository](https://github.com/AWS-Final-Project-Season-4/student-flea-market-fe) |
+| Thứ Ba | Tìm hiểu cấu trúc dự án, REST API, kiến trúc Serverless và luồng xử lý dữ liệu. | 24/11/2026 | 24/11/2026 | [Building Serverless APIs](https://000066.awsfcaj.com/), [Serverless Backend](https://000078.awsfcaj.com/) |
+| Thứ Tư | Tìm hiểu CloudFront, Route 53, ACM và quy trình xử lý hình ảnh bằng S3, Lambda. | 25/11/2026 | 25/11/2026 | [Amazon CloudFront](https://000094.awsfcaj.com/), [Amazon Route 53](https://000010.awsfcaj.com/), [Custom Domains and SSL](https://000082.awsfcaj.com/), [Serverless Backend](https://000078.awsfcaj.com/) |
+| Thứ Năm | Phát triển chức năng giỏ hàng, kiểm tra giao diện và cập nhật mã nguồn lên GitHub. | 26/11/2026 | 26/11/2026 | [Frontend Repository](https://github.com/AWS-Final-Project-Season-4/student-flea-market-fe) |
+| Thứ Sáu | Tổng hợp kiến trúc dự án, ôn tập kiến thức AWS và hoàn thiện Worklog. | 27/11/2026 | 27/11/2026 | [Optimizing the system on AWS](https://cloudjourney.awsfcaj.com/3-optimize/), [Application Modernization on AWS](https://cloudjourney.awsfcaj.com/4-mordenize/) |
 
 ## Nội dung học tập và thực hành
 
@@ -261,19 +261,6 @@ Quy trình này giúp giảm tải cho Backend API và tối ưu dung lượng h
 | Chưa hiểu rõ kiến trúc Serverless của dự án. | Phân tích vai trò từng dịch vụ AWS và luồng xử lý dữ liệu. |
 | Lo ngại phát sinh chi phí AWS. | Kiểm tra Billing, AWS Credits và quản lý tài nguyên không sử dụng. |
 
-## Tài liệu tham khảo
-
-- [Student Market Backend](https://github.com/AWS-Final-Project-Season-4/student-flea-market-be)
-- [Student Market Frontend](https://github.com/AWS-Final-Project-Season-4/student-flea-market-fe)
-- [Content Delivery with Amazon CloudFront](https://000094.awsfcaj.com/)
-- [Hybrid DNS Management with Amazon Route 53](https://000010.awsfcaj.com/)
-- [Custom Domains and SSL for Serverless Applications](https://000082.awsfcaj.com/)
-- [Cost and Usage Management](https://000064.awsfcaj.com/)
-- [AWS SAM Developer Guide](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/)
-- [Amazon S3 Presigned URL](https://docs.aws.amazon.com/AmazonS3/latest/userguide/PresignedUrlUploadObject.html)
-- [Amazon CloudFront OAC](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-restricting-access-to-s3.html)
-- [AWS WAF Developer Guide](https://docs.aws.amazon.com/waf/latest/developerguide/)
-- [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/)
 
 ## Kế hoạch sau chương trình
 
